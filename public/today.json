@@ -1,52 +1,52 @@
 {
   "version": "v3.9.2",
   "tradeStyle": "資金流強勢版v3.9.2",
-  "generatedAt": "2026-11-29T04:47:25+08:00",
-  "asOfLocal": "2026-11-29T04:47:25+08:00",
+  "generatedAt": "2026-11-29T15:47:13+08:00",
+  "asOfLocal": "2026-11-29T15:47:13+08:00",
   "date": "2026-11-29",
   "marketState": "weak",
   "hotThemes": [
     {
       "rank": 1,
       "theme": "AI伺服器",
-      "score": 26,
+      "score": 33.05,
       "news": [
+        {
+          "title": "搶攻AI伺服器水冷商機！「銅材大廠」特殊新型銅材前10月營收衝11.5億元明年營收占比上看5成 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMijwRBVV95cUxONGk3bHh3SUdsRU45aWk3eWNzRS1iZ3diNFNZbkVDMm50Y2RCV3o5aXUxLWRzc1p2YVljSUYwZUVXTVQwRlBxeWJXZzBmamdXRDA2Q1FRNjdINk9nbC1BbHVsZDh1RVNPSHBkRDMxWE9SY2I4b0x1aU1tVVBGSDl6UlAya3NaanNtMHZBMzRCMlo4Nkl1UjltSlU0cldkR056ZjJIekVSeU1Iby1ocnEzRE9uSER4X0VBNkJCR3hzcWg1RmhfeWMzazBYdkFVcUpiMkJqSmZqMGRaTUdOa1VDZU9LT3pzbWltZ19zSnRPc1dKVkNwbng2Q051TnFTZXAwNmZFWm5QWk1jZGZkajBYTC1PQ2xsSHR3SmpVeThmNU1zbWdBWWplLXNqR1hsX0NybWhqcmVxRnozazFXV25ydjYycXp2RHVRdXdpdjR4ZUpCM3h6UDQ5dkNNV2VYenM0YTlRSFZMRVJ5TEZsNGg5SE1FTW92bjVSeDZIZkZnSWZSMWxyejJHdFVyRURQc3FhUUJsVTF0YnM1T3hFWmV5bmRBcFhDSmllNXZpdDBCaXlEZEpUQWhBYlFoNlAxZWRqUkpZVUd3d0cxQlp5NzRwdUlSYWszZGFoY3VKZFFTWmRDYzRDRlI2Qmg3VjFKVWVWU2kzLTJWSTBmVVptM0JTdE51ZnRmOVQ0SGRrXzlQaw?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 22:40:00 GMT",
+          "score": 3.2
+        },
         {
           "title": "野村重申「這幾檔」台股「買入」評級！看好2027年AI伺服器市場、上調營收預估 - 鉅亨網",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vTU1sT0lpWi1GYWxLX2Z0czV4U1pxOTF5ZndBN3VJX3NDVWVOYTFZWnEzRHE3ZXhMQVpWRGZjaDNtZ3BCdzNCeUEwS1NYNlU?oc=5",
           "pubDate": "Sat, 28 Nov 2026 09:10:03 GMT",
-          "score": 3.2
-        },
-        {
-          "title": "戴爾AI伺服器積壓訂單衝上1323億美元 美股期指齊揚 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPaFBnWnZwWU1lRlF1aDZhSW80dG9PSmZoc0VVSHU4TVh1NXpUZ1U4aHpUVjNtTENMQVkzUHlIWUw1QkhkRWhEdDk0OGVIQ2htT2lTei1vV3hMWmtJOFZjMG13WVZTMkxFTjVmUFQ3TmhzeEt6NjZCNXBpbTBWYXRHUnJqNFhlZXljUUJ6WnVBaHBrT21hQUxPYkxwUmVMajZUZUFYS0pxaHhxeWE2UkNKOVRCNEc2WFVtSWd2V2JjRXdxZVpiakZJQnJENXZmS2FhRzA1YmtjVWV6eG0wX2tZblBoOVlMSnV0SC1FSTRubmhiRGlWcGVHbkE1d2VEZjFpenV4OVQzWHM1V2hOTDg5UGFrOGEwd0pEcHBseWZQanZnOHpTcHBhd3NEcG14cF9kbmtrTDMxRjRyUUg5Szd3Y1cwczZDbFh1bmd3a3ZHRDRhS1A0?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 00:43:58 GMT",
           "score": 2.7
         },
         {
-          "title": "2330 台積電 - 野村重申「這幾檔」台股「買入」評級！看好2027年AI伺服器市場、上調營收預估- 股市爆料同學會 - CMoney",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MdW5FN2hXakhQRFdRRi1qa2ZCQU1ScFkwT1JQbGN2R3VRNmJQRF9KTU1VOXRWU0dkZ2dfTzVHU095b1BiRnJaSzFsNGVub0dhaHladXlaSDk?oc=5",
-          "pubDate": "Sat, 28 Nov 2026 09:12:40 GMT",
-          "score": 3.2
+          "title": "AI基建商機外溢 電源、液冷、高速互連成台廠新金礦 - 自由財經",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VamhFbWk5VEF5QVZva09DSHdHNTB2X09DNWhUbXFNdk13Q01pQ1FfVTYwQkdHWUtTTnNmZ3UwVXFVM1k2VDI5MFhQQWlEdmdPRHczcjJpaldMSE4tMUhN0gFkQVVfeXFMTkJyamZ2UllPNXFxc3lMcEZ4TFpxOWwtMkdUbzhYU1VScVhIc1dhalprVlhoSGxVMjl1ZkdQazZtTXdZdkhTa0U1SG1oQUZMSWZJTjlLR0NFX0ZfeGpUcFdwTmNGYg?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 02:20:00 GMT",
+          "score": 1.6
         }
       ]
     },
     {
       "rank": 2,
       "theme": "CPO/光通訊",
-      "score": 23.6,
+      "score": 23.1,
       "news": [
-        {
-          "title": "光通訊概念股有哪些？從InP磊晶到CPO封裝，上中下游供應鏈解析 - 口袋證券",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vTnNuQkptQnRiUEFlY3hqdy11MUdqcWI3QkExTWZZa2U5ZEUtUWlrWUhjb1N4eDR3YktPRGNvV1dFOHlObWp1WjJEODZBYU05ektEVFNR?oc=5",
-          "pubDate": "Fri, 16 Oct 2026 13:49:38 GMT",
-          "score": 1.1
-        },
         {
           "title": "矽光子CPO是什麼？2026矽光子概念股與光通訊產業鏈一次看｜豐雲學堂 2026 年 11 月 - 永豐金證券",
           "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPWlBnU0JkZ1cwVl96YUhUSFViNlo3NG9DdEhwbXVUQnBIMkVFa2VVWXY5NXFWZWJ0TkF1RmstVG5ZYUd4VlVPbU9HbVB6aWd1d1c2Z0g2QzBtUkQwdl9GR2lBMmFqRmFXS2M3OXFxVHRZWEgzU1ZBMnlTdXZQbGhoaGRIRldKQTNyNjhheHNtNThGbHhrOUFzdHU0MW10UnRqdVRYM1QyVXdzS1ZQbzY3bmdHaGltaDFXTUJpTlFXd0VrN0tlbndYRDZLS1hyaFNKbnVjT045bVN4Z0M3NUtyd2VlVERfVlB3N2FrN05JcC1nRGVTMlVXMzhxeDZjaF9ZSDZOVmRQWGwtM0IwTkhpdzFMdi1fWUpQckg3eEFoemFFT0tZanNCY01LLXB4dks5cUZmMVBRRGhhZFc3MzFRZlNudmVLeXFjcDR0Wk4yVVJORThGWkZBWi1mcGVnNUhDdXlGc3JPZWRydFNUODlBa1FVU05VNXdHdk5oVTYzVnJfZVRDTjhtQ1dId2RjazQ?oc=5",
           "pubDate": "Tue, 28 Jul 2026 01:24:10 GMT",
           "score": 1.65
+        },
+        {
+          "title": "光通訊概念股有哪些？從InP磊晶到CPO封裝，上中下游供應鏈解析 - 口袋證券",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vTnNuQkptQnRiUEFlY3hqdy11MUdqcWI3QkExTWZZa2U5ZEUtUWlrWUhjb1N4eDR3YktPRGNvV1dFOHlObWp1WjJEODZBYU05ektEVFNR?oc=5",
+          "pubDate": "Fri, 16 Oct 2026 13:49:38 GMT",
+          "score": 1.1
         },
         {
           "title": "邁威爾3.75兆併Lumentum！光通訊概念股有哪些？17檔台股、CPO進度一次看 - 數位時代",
@@ -59,14 +59,8 @@
     {
       "rank": 3,
       "theme": "半導體",
-      "score": 19.75,
+      "score": 20,
       "news": [
-        {
-          "title": "台股收盤大漲956點！台積電小跌 PCB記憶體5檔熱門漲停 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOZE83d20wMmRjbkFRZEtGM0VSQ1RXZzVSVlZNRTl1OGZkZS1XbUF0NzlRWWNZbzQza2hHUUZEVW1HQlQ1UlhWZ0JrREJYSUgtcGZDWE5rNWtxME1DVExkanF2dmpGaTUwVlVselAtdWhWNW5BdFdxVkNGQmZ1SGJwcWVuUkwzYWc4elVDdTZTaWNkWDJGMVBWZnU0eGxkRVpJS1Z2UUFYZ05qMk84amVNY3hTSDdqc0psQWZxWXFwWGRFTnR4VWhZRFBhVjFUNzc4UFpLaURqbnd0blFObG1kNy04SmdaX2E1NENHck1aMjdHcWxXbXVYU2JoaHFnUmprU01sdS1SallxN3g5M2dzNHNoYzhTQXFyQUZ1MzNRUlVIUzJxbGxzdTZQR2hOWXNKTU5Cd2lDMkp0NnhHbHlLYjF2T1U4eUYxeEJFMWFmQWVJM1dib2Nv?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 06:07:24 GMT",
-          "score": 1
-        },
         {
           "title": "今日漲停股｜台股大漲956點，PCB、記憶體、被動元件齊攻，華邦電、南亞科、華通亮燈1126｜豐雲學堂2026 年 11 月 - 永豐金證券",
           "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQTnBDc2ZOUEZhZ1kwTXY5Ui1hNlhJVW02ejNjWnhWeGJ5alpEV0NfVGMxQ1ROLUhQV2FObHlmX0t3SnlLWHdZS2xSdFVlSFBEM1BBZWlzT0RLQzFVd0RrM1VZUmJGaVlCQmd1R1ZzVHhhdzNaMmhRa04zOWV1amprTlliNTNYM0o0YW55cXJmZnMyUk9sY2tLZHZfd1l1SUFFd056em5hQzZLUW9OaG5IZjB6RWtpTm5jTjc0OHZDVG15SDl1aU1fMVVmdy1NOGRXN0VwT0NxUkdnbEZ6cDc5T0hjUTdnelZOTVE3bFBialRCUlRqV0FyQmVZWU1LY3dPWUJicWtDdE9lMDFNZVJPN21raFlVcGEtMjRZdUJfVDA1eG5paDVMWk1HNDRXN3NlOFEtZ2NpX2t1LWNlZDhITV9QeGlQWEtnOFI1UER0dEFLenFOb2UtUHN1dVN2UlltNVRMOTJBMlpzZEJXNWsyMXhGRkFQTzZrVG9TdVkwQmZZc0J1ekdqOFVVY1BpV0hkUGtsV1RkQ3V1ZE1vSVo3djVTTEJnQWRxa1JBcHk2VGpESVpmNlpKaXBRVzNDRTlSd3U2QU1pSVQ2c2poeGJzdm82VHVrWVZYeUtrbnc5R1ZWUVVpRlhWcHVMcFVpbk5KN1NIVjhn?oc=5",
@@ -78,56 +72,62 @@
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrVFduT1p5S1BabDUxRTFnYUZORU9OTDlVcmlidGNaN0tZR2tZT29uU0ZLQVBRNmpIUklUNy12N3AtLWNOeXlGMWRhSVVTMk9NNFAwTHNLRmFKd9IBX0FVX3lxTE53U3hIRTNnR25ONUl0VEw1aEI4MURnMEM4NTFXTVhhNmRQQ3hXbnRfTEE3bmJoVEktN216T2d0ME54WE1tMzJCbklKWC1YU21qek5ZNGRHdFRKa05TTHlR?oc=5",
           "pubDate": "Fri, 27 Nov 2026 15:45:28 GMT",
           "score": 1.15
+        },
+        {
+          "title": "黃仁勳回歸行情上沖下洗，輝達概念股還能追？五大 AI 供應鏈盤點【黃仁勳11天回鍋懶人包】｜美股觀察 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxQbkRkVVZiZVJqaFFiVlB3bk41ZVZTa19KaHBmTW1iV2ozRGFWRzIyaTF4cmtpanNBNXRHcmlONlFmWkJpdTZtWXR2ODc5eVZLN2YtMGF2dmY2Q0szVDAwTDhnME9JUk5rWEEzOUZYY1BHWFRZU2hyaENMd0I3T2JjS2Fua1I2akRaWTRPRHczbmh3Sm4yb0ExV1ZIRHgxWjhOZ3cyZWw3aTJvQ29tV2VFNmxCUVhSdUNKWmlLQU94SDJsR2ZkdkVvSE1TVnFZTE1nal83dlpMQ25DNGxfODVJTm5mVlBDN3pxVEwzNldyd2pTZnNlSUJhYXRnbmRSSDdtSUMyd0licFZPQmNiN1pUQmhjV19OZy1OSnRadnVyQWNSRmxBMTcwN0hUakVMUGphUzlUNThLd1hzcVR2NkJ2allUcC1ibGtuZDhQY2FzTU04cmg3NGZPaTVhWGRtR09USzF0cXc4UHU0eWlaWC1DUHIwQTdyUVcxVFBiTy01ZWdLeWRhX1VDNGxpUHRudEYyWWZDV1FEV0pvSzRRWHFNLUxhaHIzMmR5RzUwXzJ3dU1DaF9xM1pVYm1SNHZLTGNWNmllUUk4bWJzNGZ3YVJBeXFhWnNELVhMU3JZZ0Zyb0pZZ1pGbmFBbzhaTm1HMUxEekdEbVBGa1ZNRE84RFZObzcySVVncVhLeHlXdm9sVHd5eXp5MkJjM0t0R2ppdGxMN2hhRFhWN19HMy1VVllBVGY1TElvdzRHOGlQQW5aTWIySEN0UnZMVTJ3VFkwM1I3bm9uVEVJLUxscFYwTWRz?oc=5",
+          "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+          "score": 1
         }
       ]
     },
     {
       "rank": 4,
-      "theme": "PCB/載板",
-      "score": 9.1,
+      "theme": "機器人/自動化",
+      "score": 11,
       "news": [
         {
-          "title": "台股收盤大漲956點！台積電小跌 PCB記憶體5檔熱門漲停 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOZE83d20wMmRjbkFRZEtGM0VSQ1RXZzVSVlZNRTl1OGZkZS1XbUF0NzlRWWNZbzQza2hHUUZEVW1HQlQ1UlhWZ0JrREJYSUgtcGZDWE5rNWtxME1DVExkanF2dmpGaTUwVlVselAtdWhWNW5BdFdxVkNGQmZ1SGJwcWVuUkwzYWc4elVDdTZTaWNkWDJGMVBWZnU0eGxkRVpJS1Z2UUFYZ05qMk84amVNY3hTSDdqc0psQWZxWXFwWGRFTnR4VWhZRFBhVjFUNzc4UFpLaURqbnd0blFObG1kNy04SmdaX2E1NENHck1aMjdHcWxXbXVYU2JoaHFnUmprU01sdS1SallxN3g5M2dzNHNoYzhTQXFyQUZ1MzNRUlVIUzJxbGxzdTZQR2hOWXNKTU5Cd2lDMkp0NnhHbHlLYjF2T1U4eUYxeEJFMWFmQWVJM1dib2Nv?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 06:07:24 GMT",
-          "score": 1
+          "title": "今日漲停股｜面板反彈與AI機器人逆勢發酵，大盤震盪爆出1.11兆，誠美材、GIS-KY、東台強勢鎖漲停 1104 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxNeGkxY3U3d1VzLUM2UWI0clplckRsaTg2TzlKNVFCM2FFUUM5Mm8zNURuSDJkYkhqeWJ2djZaeUtPOGJZWEVBeTRrTHNKb21zUk10akh0ZDgyeE5CemlKbG5qa3BPMEloalJlWEVIeWhOdm1hZjZOcVRXMVQ2c2czdTNhYkVYcVFnazFkVHVMUDA1TEdyRlhOUmE1WU93elJXSGd2a29ZYUF2TktKZklQX0IteFFJSEZOLTRudy10d3Zka1VuOHdzUHJGdUlPR0hOdml5T19qSVJVYnAyRXFEWDI0QlgwY0VPMFJweFJ1RGlIYmEwS2pNUVNEV0JObGRZanhTR2prWjkxZC1JZm14V2dhZkZTdXdnRTc0NHdadXVYdjdCZU45Tm5nQjJaY2Qwc0VNMEU5SXJoRkdRWWFwMjlNUndDTlpJOW1kUjR1Y1MzMzJIem54NEhxMkljeXhUd0R6Y09sR3Y5X0QyQWJSbzJXNi04d1ZCU1pnMlNNZXhORTdVTFF4WTY3dmFCVTFfbGYyUEhuU0RFTWFFNGZKWWIwc3Q0RFpCZjdxb0RCLWNXNERMTk5YdWFMOWVwR3p0TnFoeDdVaVB3TFNaWWtadmJTQ1libWFvSzl4cnJHRlNQSnB1bTE1VlFiVURkOVAyVlEyV1J4YmNoZmViOGIxRjFtMWVwT2lDbTVIWWhXLXRpSHFrNHdDZHk2bnlnU0g2dzhuRmNNS2tNOXdWNXVtTndsX285b0E?oc=5",
+          "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "score": 0.55
         },
         {
-          "title": "今日漲停股｜台股大漲956點，PCB、記憶體、被動元件齊攻，華邦電、南亞科、華通亮燈1126｜豐雲學堂2026 年 11 月 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxQTnBDc2ZOUEZhZ1kwTXY5Ui1hNlhJVW02ejNjWnhWeGJ5alpEV0NfVGMxQ1ROLUhQV2FObHlmX0t3SnlLWHdZS2xSdFVlSFBEM1BBZWlzT0RLQzFVd0RrM1VZUmJGaVlCQmd1R1ZzVHhhdzNaMmhRa04zOWV1amprTlliNTNYM0o0YW55cXJmZnMyUk9sY2tLZHZfd1l1SUFFd056em5hQzZLUW9OaG5IZjB6RWtpTm5jTjc0OHZDVG15SDl1aU1fMVVmdy1NOGRXN0VwT0NxUkdnbEZ6cDc5T0hjUTdnelZOTVE3bFBialRCUlRqV0FyQmVZWU1LY3dPWUJicWtDdE9lMDFNZVJPN21raFlVcGEtMjRZdUJfVDA1eG5paDVMWk1HNDRXN3NlOFEtZ2NpX2t1LWNlZDhITV9QeGlQWEtnOFI1UER0dEFLenFOb2UtUHN1dVN2UlltNVRMOTJBMlpzZEJXNWsyMXhGRkFQTzZrVG9TdVkwQmZZc0J1ekdqOFVVY1BpV0hkUGtsV1RkQ3V1ZE1vSVo3djVTTEJnQWRxa1JBcHk2VGpESVpmNlpKaXBRVzNDRTlSd3U2QU1pSVQ2c2poeGJzdm82VHVrWVZYeUtrbnc5R1ZWUVVpRlhWcHVMcFVpbk5KN1NIVjhn?oc=5",
-          "pubDate": "Thu, 26 Nov 2026 12:08:23 GMT",
-          "score": 1
+          "title": "AI機器人、車載鏡頭夯什麼？光學概念股，一文看懂AI「眼睛」供應鏈受惠股- 財經新聞 - PChome Online新聞",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0dQYWJobmtuWENfbmlhcGdoZU9Wb2dIZnlNRHlyTlQ4d0xrdGFibmQzck5uSGZFWDRtYklTTWNXSEVwUU1ERF9tVFpZdUI3eWxzS2RhTUF4eWpHWFlDS2xGbV8wQlFRQ3B5LXNEaEJwSFp6dW9MWVloLWdoRXF4MzBadTZ4Z3M?oc=5",
+          "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
+          "score": 0.55
         },
         {
-          "title": "AI下一波飆股藏在這？光通訊、CPO、高階PCB成新主戰場 13檔台廠被點名受惠 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxQTDA3ZElnV042Xy1ReWFjcVN5b3hJMzFELU81RHBXRlRBY3hqX0EtZXlUVVB1VUYyakI1Mmx1blZlbUJjdjJrVTFSTjZkcEVPOVJGNzJOTTlSSGY1Q3lkYVRPSV92UklIWTZmaXlkOHIwNUxqTjJaaXRDcFNFaWNXbGt2ZDR2U0NZUlpHWlNUYXFOYWsyamJ6YW5TY2hmeWRXbmFiT3R1cVJtaFEtNGlPSmxZWXpzWEZoV1BIdklZUDJGQl9rWkpuVzhpMFVqSEk2clJLWVp1SlQ3azNJeGZRdlNHR3JGbENjaTU3Snp2aXpQbzRaNjNETDdwNG5Qb0xtcDBib1FhZThUY2ExVFpFckh2NUdaUEtMNjQtTkNnMTlfV0xGS0w3V0ZnN3MxbUZKRUJXbmxkQjRia3lMMDB1Qmd6bk54MnVaNmpfVTdUTHpUVGZIXy1hbGVLQkF0NF9pdlhRZy1QY1V6dXNKM2JaNzZmRXZFd1FyV1NkaWlzUGc0SEJFRU5ybjViZ0hLLXU2V0FvemF0VzFhVzFxZmRrWFlCckFYZnpsT2tpT3dyQnZuaHdhOVN2WHJmTVVDbzg3RUM2eW1R?oc=5",
-          "pubDate": "Sat, 13 Jun 2026 07:00:00 GMT",
+          "title": "達明攜手廣達進駐德國車電廠 AI機器人升級車載生產線 - 鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBkNTJMQ1VTbWJVNDZRSS0ybWZ6TzN5aTJlY25MOFY5VXRoQmgyMEFGY0o0Qm1uZXlFNEVRSjRIRmRQRzZiTENEckVzMHRrQ00?oc=5",
+          "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
           "score": 0.55
         }
       ]
     },
     {
       "rank": 5,
-      "theme": "機器人/自動化",
-      "score": 7.7,
+      "theme": "電源/連接器",
+      "score": 7.65,
       "news": [
         {
-          "title": "AI機器人、車載鏡頭夯什麼？光學概念股，一文看懂AI「眼睛」供應鏈受惠股- 財經新聞 - PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0dQYWJobmtuWENfbmlhcGdoZU9Wb2dIZnlNRHlyTlQ4d0xrdGFibmQzck5uSGZFWDRtYklTTWNXSEVwUU1ERF9tVFpZdUI3eWxzS2RhTUF4eWpHWFlDS2xGbV8wQlFRQ3B5LXNEaEJwSFp6dW9MWVloLWdoRXF4MzBadTZ4Z3M?oc=5",
-          "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
-          "score": 0.55
+          "title": "AI基建商機外溢 電源、液冷、高速互連成台廠新金礦 - 自由財經",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5VamhFbWk5VEF5QVZva09DSHdHNTB2X09DNWhUbXFNdk13Q01pQ1FfVTYwQkdHWUtTTnNmZ3UwVXFVM1k2VDI5MFhQQWlEdmdPRHczcjJpaldMSE4tMUhN0gFkQVVfeXFMTkJyamZ2UllPNXFxc3lMcEZ4TFpxOWwtMkdUbzhYU1VScVhIc1dhalprVlhoSGxVMjl1ZkdQazZtTXdZdkhTa0U1SG1oQUZMSWZJTjlLR0NFX0ZfeGpUcFdwTmNGYg?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 02:20:00 GMT",
+          "score": 1.6
         },
         {
-          "title": "達明AI機器人進駐廣達德國廠！搶攻歐洲車用電子 導入ECU檢測產線 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxPdkR2OXZmNUFqS1ZMRWZTSmlIdmc5LTVHNkZJYlRwV0JGdTFGLWgtZVZxbHN5WEZFRlZkallQb0taQXAzcnk4QlZHTnBzcTZaRnRfS1dVOURxdjR0OTVMR3pZZmV4eGg5dGZaVlNPOUdNRnJUajFYcVIycXNNUzE0VFBEcUZTMHBhT3Z5WTFQU1U2YUNYZ0JoU0czYmFqUmhtY2FCTjZDdThFVmI4U0lGNHc5bW5NMFk5alJIZ29BRkJFTkYtM29QbHl2SzlrOTFOeHR6bEF3eXZDQWdVaGduZEVwLUZsdVN2eHZtVEZSemNnc0FOczZ6NzJvc2swWmhGaTQ2U0NoMmMwUkhyNVY1TDhYWUl3NjNqNUQxdlRsVE9IanVGWURZemN5QTJEbDZzWmJhLW5ROExESk05WFJZemlzYWNJWlFhOUU0LUh3ell3QVJENThfdzZ5cEZycWhNVnp3X3BjNXVXSERIU1l1bFlCdWxhVFNkbmxjaDRaN2RkWU9iLUpyVzhOOEFJZHduTDMzd2FXR083b3Zo?oc=5",
-          "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
-          "score": 0.55
+          "title": "最新布局曝光！主動式ETF 00991A砍光國巨*等「這3檔」 改押AI伺服器、連接器 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPekZ3N25yS0NaMWZ3N3ZmQ3VWdXJZZE5DT21qZFlhUlpnQndNLWRrRjVIaWZJeVZSejVHczEyTjIzVTN1Rk1qSXhXejZxU1I3ZTNuamRtTUVMbmRLcGxFSkJNSEpaNVhNU1BQVVJIT0tRSERLX2NYOWdOcmhSYkdJcTVManFfaTlQY2RscF9xWGxaNkdUYkdVcEd2ZXN2VDN1OXl2dDB1UjFPajBVRmpTYnZSVzNGMHFFMEZFV1RleGVPR01pdnBBTjJwa1Fia0FqekN4b19OR0hva21WLXdtU3YzdGdCcmhWNXlQTmlZV0U1Q1pNWU9PNTVEUFJhVXhHc0RfSUZwMWc4LThESXZiaDU3OFJ6d1d1aVZiaHN6dWhJNVo4SDloTkxveVY1Zw?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 07:13:36 GMT",
+          "score": 1.15
         },
         {
-          "title": "達明 AI 協作機器人 導入廣達德國車載生產線 - 經濟日報",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLQWoya18yRkJKSlV0cWkwLXo5cXI3dVhNT3kydFNGRG4xeVVXYzhvS1pfM3Rta1p4MkZieUQ5clk4ay03QjdYUDV4eUxHTUV3Q3dCX0xCTlVFYTTSAWBBVV95cUxOZlNMTml3X3FZRERXRTVVV1pFREhQWFVrR2xTT2VIUF9nR2VVMTg0eDJUZ2xSam93Q3kyTWJmczlRT0V0el9WdTkySERHU0FCMVpVME5zcHlRWUlPV3pGRHk?oc=5",
-          "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
-          "score": 0.55
+          "title": "算力中心全滿載！「連接器大廠」每月進帳逾3千萬 明年AI高速線出貨再衝高 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNLXRCUjdHZWxSc2VGdTF0SGN6MWlIZThhRmlaNmczRDB6QmEzNzhEU0doRjhHcUFGeDRpRlBES1hqWDNvZk9zRTBJYkstcXBobDItelVXa082dzRtYWVpeTFLNnBpWHlaV0JpT01LNzBTdVZQT1RMSDhaOEJuelJJZDhQWnRGRzhTeWN6WGdlT0QxeXJ1S21ZZlg2a3hVUWhpVUVDY0gtbG5rNUYxMWxEYUlLUHJIbEpBcU55YnZtQ0pBeDJvVDRSRHpKU0tVV1UxUlE2YVNwWDdqSnY2QjNLYXhwaW5uRFFDZ0FZQ1p1MTk1Yy0za09FdHJ0ZjVYOWRqVXhleXVjTXdHNlg4ckxNZUtCcFJray14akZ5TnJvM29QMU9JRmJjZGJVWExPVm5DcC1XV1V5b1RuMGpUa19SU3R4eXQzY0RUYnEzVTM4VTVGdEY0SnYtYkxnTmljWFR0anpyV3BZTFdZeWdkMGkyZVRlVDZfT0VpTFFNbm85cWtPRVloMTFZMXVQYjQ0SlFSVmZoV290dU5KZWJ6SW9NbXA1QmlINy11SzZqblNydG5WU1lHaF81dUhrSVhaUVU?oc=5",
+          "pubDate": "Sat, 28 Nov 2026 05:41:41 GMT",
+          "score": 1.15
         }
       ]
     }
@@ -138,10 +138,10 @@
       "rank": 4,
       "symbol": "2385",
       "name": "群光",
-      "score": 51.693,
+      "score": 58.093,
       "baseScore": 50.058,
       "instScore": 7.1,
-      "themeScore": 0,
+      "themeScore": 3.2,
       "lastClose": 101,
       "rsi14": 61.94,
       "volRatio": 2.14,
@@ -195,14 +195,20 @@
         "電源/連接器",
         "電源供應器"
       ],
-      "industryRoots": [],
+      "industryRoots": [
+        "電源/連接器"
+      ],
       "industryRoles": [],
-      "matchedThemes": [],
-      "matchedThemeReasons": [],
-      "theme": null,
+      "matchedThemes": [
+        "電源/連接器"
+      ],
+      "matchedThemeReasons": [
+        "核心題材:電源/連接器"
+      ],
+      "theme": "電源/連接器",
       "marketState": "weak",
       "asOfDataDate": "2026-11-27",
-      "reason": "20日強勢突破 / 主力爆量 / MACD多方 / 短線加速 / 投信加碼 / 逆勢篩選",
+      "reason": "20日強勢突破 / 主力爆量 / MACD多方 / 短線加速 / 主流:電源/連接器 / 投信加碼 / 逆勢篩選",
       "tradeStyle": "資金流強勢版v3.9",
       "isAlternate": true
     },
