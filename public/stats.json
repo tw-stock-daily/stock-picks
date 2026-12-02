@@ -1,10 +1,10 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-02T11:37:48.970Z",
-  "range": "2026-02-05 ~ 2026-12-02",
-  "totalHistoryFiles": 285,
-  "validPickDays": 228,
-  "totalSamples": 373,
+  "generatedAt": "2026-12-02T21:49:05.273Z",
+  "range": "2026-02-05 ~ 2026-12-03",
+  "totalHistoryFiles": 286,
+  "validPickDays": 229,
+  "totalSamples": 376,
   "d1": {
     "samples": 370,
     "wins": 173,
@@ -36,14 +36,14 @@
   },
   "dailyHit": {
     "tp1": {
-      "days": 228,
+      "days": 229,
       "hitDays": 121,
-      "hitRate": 0.5307017543859649
+      "hitRate": 0.5283842794759825
     },
     "tp2": {
-      "days": 228,
+      "days": 229,
       "hitDays": 111,
-      "hitRate": 0.4868421052631579
+      "hitRate": 0.4847161572052402
     }
   },
   "details": [
@@ -6745,6 +6745,60 @@
     },
     {
       "date": "2026-12-02",
+      "pickDate": "2026-12-02",
+      "symbol": "2049",
+      "name": "上銀",
+      "entry": 297.5,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 306.43,
+      "tp2Price": 312.38,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "pickDate": "2026-12-02",
+      "symbol": "1477",
+      "name": "聚陽",
+      "entry": 249,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 256.47,
+      "tp2Price": 261.45,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-03",
+      "pickDate": "2026-12-02",
+      "symbol": "2597",
+      "name": "潤弘",
+      "entry": 200,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 206,
+      "tp2Price": 210,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-03",
       "pickDate": "2026-12-02",
       "symbol": "2049",
       "name": "上銀",
