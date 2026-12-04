@@ -1,10 +1,10 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-04T01:18:04.635Z",
-  "range": "2026-02-05 ~ 2026-12-04",
-  "totalHistoryFiles": 287,
-  "validPickDays": 230,
-  "totalSamples": 376,
+  "generatedAt": "2026-12-04T21:24:32.071Z",
+  "range": "2026-02-05 ~ 2026-12-05",
+  "totalHistoryFiles": 288,
+  "validPickDays": 231,
+  "totalSamples": 379,
   "d1": {
     "samples": 370,
     "wins": 176,
@@ -36,14 +36,14 @@
   },
   "dailyHit": {
     "tp1": {
-      "days": 230,
+      "days": 231,
       "hitDays": 121,
-      "hitRate": 0.5260869565217391
+      "hitRate": 0.5238095238095238
     },
     "tp2": {
-      "days": 230,
+      "days": 231,
       "hitDays": 111,
-      "hitRate": 0.4826086956521739
+      "hitRate": 0.4805194805194805
     }
   },
   "details": [
@@ -6799,6 +6799,60 @@
     },
     {
       "date": "2026-12-04",
+      "pickDate": "2026-12-03",
+      "symbol": "2453",
+      "name": "凌群",
+      "entry": 65.7,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 67.67,
+      "tp2Price": 68.98,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-05",
+      "pickDate": "2026-12-03",
+      "symbol": "1477",
+      "name": "聚陽",
+      "entry": 265,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 272.95,
+      "tp2Price": 278.25,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-05",
+      "pickDate": "2026-12-03",
+      "symbol": "2301",
+      "name": "光寶科",
+      "entry": 230,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 236.9,
+      "tp2Price": 241.5,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-05",
       "pickDate": "2026-12-03",
       "symbol": "2453",
       "name": "凌群",
