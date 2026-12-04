@@ -1,106 +1,52 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-03T15:41:57.210Z",
-  "range": "2026-02-05 ~ 2026-12-03",
-  "totalHistoryFiles": 286,
-  "validPickDays": 229,
+  "generatedAt": "2026-12-04T01:18:04.635Z",
+  "range": "2026-02-05 ~ 2026-12-04",
+  "totalHistoryFiles": 287,
+  "validPickDays": 230,
   "totalSamples": 376,
   "d1": {
-    "samples": 373,
+    "samples": 370,
     "wins": 176,
-    "winRate": 0.4718498659517426
+    "winRate": 0.4756756756756757
   },
   "d3": {
-    "samples": 367,
+    "samples": 364,
     "wins": 184,
-    "winRate": 0.5013623978201635
+    "winRate": 0.5054945054945055
   },
   "d5": {
-    "samples": 364,
+    "samples": 361,
     "wins": 152,
-    "winRate": 0.4175824175824176
+    "winRate": 0.42105263157894735
   },
   "tp1": {
     "label": "+3% within 5 trading days",
     "pct": 0.03,
-    "samples": 373,
-    "hits": 285,
-    "hitRate": 0.7640750670241286
+    "samples": 370,
+    "hits": 283,
+    "hitRate": 0.7648648648648648
   },
   "tp2": {
     "label": "+5% within 5 trading days",
     "pct": 0.05,
-    "samples": 373,
-    "hits": 230,
-    "hitRate": 0.6166219839142091
+    "samples": 370,
+    "hits": 228,
+    "hitRate": 0.6162162162162163
   },
   "dailyHit": {
     "tp1": {
-      "days": 229,
-      "hitDays": 122,
-      "hitRate": 0.5327510917030568
+      "days": 230,
+      "hitDays": 121,
+      "hitRate": 0.5260869565217391
     },
     "tp2": {
-      "days": 229,
-      "hitDays": 112,
-      "hitRate": 0.4890829694323144
+      "days": 230,
+      "hitDays": 111,
+      "hitRate": 0.4826086956521739
     }
   },
   "details": [
-    {
-      "date": "2026-06-03",
-      "pickDate": "2026-06-03",
-      "symbol": "8104",
-      "name": "錸寶",
-      "entry": 44.6,
-      "d1Close": 42.75,
-      "d3Close": 40.25,
-      "d5Close": 39.25,
-      "d1Win": false,
-      "d3Win": false,
-      "d5Win": false,
-      "tp1Price": 45.94,
-      "tp2Price": 46.83,
-      "d5HighMax": 47.79999923706055,
-      "tp1Hit": true,
-      "tp2Hit": true
-    },
-    {
-      "date": "2026-06-03",
-      "pickDate": "2026-06-03",
-      "symbol": "3042",
-      "name": "晶技",
-      "entry": 217,
-      "d1Close": 208,
-      "d3Close": 210.5,
-      "d5Close": 214,
-      "d1Win": false,
-      "d3Win": false,
-      "d5Win": false,
-      "tp1Price": 223.51,
-      "tp2Price": 227.85,
-      "d5HighMax": 245,
-      "tp1Hit": true,
-      "tp2Hit": true
-    },
-    {
-      "date": "2026-06-03",
-      "pickDate": "2026-06-03",
-      "symbol": "2317",
-      "name": "鴻海",
-      "entry": 307.5,
-      "d1Close": 293,
-      "d3Close": 269.5,
-      "d5Close": 263,
-      "d1Win": false,
-      "d3Win": false,
-      "d5Win": false,
-      "tp1Price": 316.73,
-      "tp2Price": 322.88,
-      "d5HighMax": 309,
-      "tp1Hit": false,
-      "tp2Hit": false
-    },
     {
       "date": "2026-06-04",
       "pickDate": "2026-06-04",
@@ -6667,7 +6613,7 @@
       "d5Win": null,
       "tp1Price": 338.36,
       "tp2Price": 344.93,
-      "d5HighMax": 368.5,
+      "d5HighMax": 369,
       "tp1Hit": true,
       "tp2Hit": true
     },
@@ -6799,6 +6745,60 @@
     },
     {
       "date": "2026-12-03",
+      "pickDate": "2026-12-03",
+      "symbol": "2453",
+      "name": "凌群",
+      "entry": 65.7,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 67.67,
+      "tp2Price": 68.98,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-04",
+      "pickDate": "2026-12-03",
+      "symbol": "1477",
+      "name": "聚陽",
+      "entry": 265,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 272.95,
+      "tp2Price": 278.25,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-04",
+      "pickDate": "2026-12-03",
+      "symbol": "2301",
+      "name": "光寶科",
+      "entry": 230,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 236.9,
+      "tp2Price": 241.5,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-04",
       "pickDate": "2026-12-03",
       "symbol": "2453",
       "name": "凌群",
