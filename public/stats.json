@@ -1,10 +1,10 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-05T08:11:24.658Z",
-  "range": "2026-02-05 ~ 2026-12-05",
-  "totalHistoryFiles": 288,
-  "validPickDays": 231,
-  "totalSamples": 379,
+  "generatedAt": "2026-12-05T21:11:12.530Z",
+  "range": "2026-02-05 ~ 2026-12-06",
+  "totalHistoryFiles": 289,
+  "validPickDays": 232,
+  "totalSamples": 382,
   "d1": {
     "samples": 376,
     "wins": 176,
@@ -36,14 +36,14 @@
   },
   "dailyHit": {
     "tp1": {
-      "days": 231,
+      "days": 232,
       "hitDays": 123,
-      "hitRate": 0.5324675324675324
+      "hitRate": 0.5301724137931034
     },
     "tp2": {
-      "days": 231,
+      "days": 232,
       "hitDays": 113,
-      "hitRate": 0.48917748917748916
+      "hitRate": 0.4870689655172414
     }
   },
   "details": [
@@ -6853,6 +6853,60 @@
     },
     {
       "date": "2026-12-05",
+      "pickDate": "2026-12-04",
+      "symbol": "5203",
+      "name": "訊連",
+      "entry": 60,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 61.8,
+      "tp2Price": 63,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-06",
+      "pickDate": "2026-12-04",
+      "symbol": "3035",
+      "name": "智原",
+      "entry": 186.5,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 192.09,
+      "tp2Price": 195.83,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-06",
+      "pickDate": "2026-12-04",
+      "symbol": "2548",
+      "name": "華固",
+      "entry": 98.1,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 101.04,
+      "tp2Price": 103,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-06",
       "pickDate": "2026-12-04",
       "symbol": "5203",
       "name": "訊連",
