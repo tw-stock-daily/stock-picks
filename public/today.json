@@ -1,40 +1,40 @@
 {
   "version": "v3.9.2",
   "tradeStyle": "資金流強勢版v3.9.2",
-  "generatedAt": "2026-12-06T15:56:34+08:00",
-  "asOfLocal": "2026-12-06T15:56:34+08:00",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-07T05:07:27+08:00",
+  "asOfLocal": "2026-12-07T05:07:27+08:00",
+  "date": "2026-12-07",
   "marketState": "strong",
   "hotThemes": [
     {
       "rank": 1,
       "theme": "AI伺服器",
-      "score": 51.45,
+      "score": 44.25,
       "news": [
         {
-          "title": "輝達出口管制再升級！嚴查台灣AI伺服器供應鏈「2大廠」傳暫停出貨 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPXzM2SXBTOEl1WjNVaHk5dTNYMF85MHNmWURkUFVKNG01WmNEYjRXanpiNXhGelFMMkVUZnluaVBXd25ENVZTWEYwSTRtVWN2YTkxR3NGSDZwVnJJOXpRcW1pbkRRLUx6b3QxNVdGNC1wZnEtdkZXS1NNMVVhMFJia0ZBX1Y4SGFfRkZLNVBRSnNFMmJNNWZyb1RvT1BkdEhlcVZ4Y3lrUzQwVmVYNGVoVmw2UC01LS1yckxDVXhDMnZDT3JxVDhiMmpxYTJ1ZnRmUGRsZFBEZExfZ19QdmF3TEIzVGlYb2VhRkZ3OTdTczZMUEpLa2liN0l1Q1drcWxLNDZhc3RpTVlsNHJsVVZUUWVsSGdjV2lnWFBfNjhhaUdHcnRYMFJEdl9WeHV2THVmUFlFeFFSVnFmQmtxMU1TUnRWalJCcmlESkNUZGIxdlF5dy15aFkzMmZVTlh3TmI1OXNuLVRnbkFUcUFQRTR4MDVvMXR6X252am9DMllES1VRZzg1T3AtZFFodUt4Vk1wSU11V3lwU0c2Skk?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 23:30:00 GMT",
+          "title": "快訊／發重訊駁斥輝達AI伺服器暫停出貨 ！華碩、仁寶疾呼：營運正常 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxORDV5RnNxX0J2SkhkdlRfb3dGcE9CeFVlaVNscUMtN1F1WTRoYTdCRm5ES25TUnNCMDMtX2NZOFdvZnRobDUwYWE3OGhkZXhpSzJHN0s4LVE5LXpPM0FOTGhTbnM4cEtMeGQzRWdtRkZQaGNNVV9wMGM2Rk12ckdqWDlqR3lOQUI2SHZIamg5X01oLTg1N3o2dUoxT0RoSmZQZkg5Z0FwNDBBdXZYX0xWanZDdzJScWxXT3ZMcTJXNEFtZllnNmNvZW8zUzVSSlZUUll1LV9RM3pSYW82cFFpbmY0bE5WQU1YMGZhOXFXQmExTHRDcmNqa2o5UVlXY0FrRkZUSTRvWGVUU2YxcXo3a0p4UlNYM2VUODZHV2pKRFAtMWZqQWZISUs0c0FPT3A3SkdjMWdSSTFGSjhhUG5pa25IT2lBVkxpS0JvSFJpc1dUc0lXOW5iQ0JWRlFFd1liOW0wc3ZCcnNsUnhOczFjMUZWbjRwNkJHNG5QWnZNNk1YYjNYajdGUTFOWVJCWV9sSW9PZlBNQV9OcWs?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 06:07:00 GMT",
+          "score": 2.7
+        },
+        {
+          "title": "輝達急喊卡台廠出貨？嚴防AI伺服器違規轉運中國 經部證實三點 - 鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LcHlCOWJ2TkRvaWNYTm00YTZHS3dyS05nbGNhSGVTMHR3MUNrb2d5NHZYZTN3WGJGcUM5T2pINk9LZ0o3UW1ta1Y2X296RWc?oc=5",
+          "pubDate": "Sun, 06 Dec 2026 15:08:59 GMT",
           "score": 3.2
         },
         {
-          "title": "華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常 - 鉅亨網",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82bkc4RkV0bmhsUmhfeTkwcmRwazNPRm5aanVVQ1VXZC1UTnE4VFYtZW12UmlGNTFIeDZUOHgxM2ZxSWJGSmp5YXhwRzB6Rmc?oc=5",
-          "pubDate": "Sun, 06 Dec 2026 06:39:54 GMT",
-          "score": 3.2
-        },
-        {
-          "title": "輝達AI伺服器暫停出貨? 仁寶、華碩重訊澄清「營運正常」 - 自由時報",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiSDVaeVcwNDZfM1VkdG8yNHlLek81UXV1cnh2WWpwTThmSS1hcWp6b1RHVE1keTBsUHlTLUlfQU9TaEdtQ1V3M3FVdUdOeDlwenQ2QXV0XzI?oc=5",
-          "pubDate": "Sun, 06 Dec 2026 05:53:13 GMT",
-          "score": 3.2
+          "title": "台股漲多震盪整理 法人看好 AI 伺服器、ASIC 及 CPO - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tRGpmd3NwM21sMzN4RDdpeE1QMFYzV1l5NHUxdW5CYjZXUXV2ak0wNUJBX1hLVU9kMWp1UUcxX21SRnJpNzJ2Q0dXTkl2YnJoMUpZaGcyaGJyZ9IBX0FVX3lxTFBqandZb0habGVvclRYalZFUXJuWUMxeE1XZU9BaTZEaGM2SlluV1pOZWtoemJNaC03Z1hPYXd1dFNOQ3FmWnBtYzcyN3R2UHVPVFh0WXpCb0VIYVNOVW13?oc=5",
+          "pubDate": "Thu, 03 Dec 2026 03:10:40 GMT",
+          "score": 0.8
         }
       ]
     },
     {
       "rank": 2,
       "theme": "CPO/光通訊",
-      "score": 25.1,
+      "score": 22.65,
       "news": [
         {
           "title": "台股漲多震盪整理 法人看好 AI 伺服器、ASIC 及 CPO - 經濟日報",
@@ -49,29 +49,29 @@
           "score": 0.8
         },
         {
-          "title": "矽光子CPO是什麼？有望搭輝達GTC大會行情？2026矽光子概念股與光通訊產業鏈一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMigARBVV95cUxOQXI2aWNFeEFDdU5KdWROLW9CVjVmR3RoRHl6amd3Zzh6VFBRbDVjTWVWREdsRmxMbDRsa0wxOTJXUjN6OWFYVEhvb0tvMW5nU05ZN2JaN1A3YmtxWnVmTzlONkNPckVveG1nbDFhM2pFd2xZdDY4ZzVnck4tQmxsOEEtNmJpenRlM2x0bnRPTXJ2QWE3SUEwd2w2TVY2TWZOTWpfM2RjNXc0M3JWSzlFUnh6SVNUdXlFV0xyQUhoYjdpWWlyUmhMcXUtZkxkTEpvYlV2c1p0S01PckZiTUY5N1pOR2hhcnhCTlpRZkl4SGNqQ09tbXFSWkdha2RJNmhpOVdzcnUtRmY3Wm1WbVJfTVRtb1dsaDVmaXJna05VUU1wVlBrdklNNnZldU1FLU1BcFd6YklTcjVSenE2c0U4VzZNWHAwOHJzUUpiVWMyQlVFc01tUmd5NzNSTnN5VmtyODBubGRRRjBCMXBfS2EzQjZTaUZhSkNDd2lWSGM5ckZIZ0owd3pDdzlybnk1Y3VhRzNzUXkzOEJTeWVuU2c2YXVJaEhsYjVEQXNvMW80RWxOOXFxeTl0bnpsWHFxaFFkT0pnSEx0LWcyS3Bma1p2NHZfZkVMeFhVQzBaUGtNQmNvUnhaaUdBS3d2WXhUQmJ0N0tLWmwzZC1WcXRoR1JSTQ?oc=5",
-          "pubDate": "Thu, 03 Dec 2026 09:47:27 GMT",
-          "score": 3
+          "title": "鴻準攻 CPO 毛利率俏 搶食 AI 光通訊傳輸商機 - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53dzNJOUpyQmtfRjJ5dXFRSXdyajFMU0tERjlPTnZGZ2xvVW1Xb2wtRGFrb1NCVlZRNUlaWnJMdjZpdEJxanRhYmV0bmJUQTZrLTVkTF9WZXlvZ9IBX0FVX3lxTFA1ME00bGw1VWFiWGVzOXFsbk12TjMzWWdSM1hfaTdUNDZ2ZFFCamFwaHQ1eGh0UkpWNml5Q1hHWmJ0S1c3cTd5blV5WHQ0Z0VLQlFnSlJ1TEY2X3dWOGww?oc=5",
+          "pubDate": "Wed, 02 Dec 2026 16:01:43 GMT",
+          "score": 1.6
         }
       ]
     },
     {
       "rank": 3,
       "theme": "半導體",
-      "score": 17,
+      "score": 18.3,
       "news": [
         {
           "title": "分析｜輝達重查台灣AI晶片出貨 對華碩仁寶的影響 - Yahoo股市",
           "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNWmpQX3I3Njd1V0RzQm51QjJ0SUVMSU43YktKWGpkT2hQcmJRNHZYSXQ5NG5wczVjczd1dTdiTkJ1ZmQtYk5URGVBRURESm9JOEtyR3JNMUVya1hWV3A1LUhLRmw5alFBcDJEZFBxa3Y4VW9hSVdCNHVnZUVoNnZWTzJKelZYSmZra2dTUXA1Ti1BcEk1SkNfeTk4OHZMYk16SGpEaE9XczYxY1N5YUZLbXlJUERDdFR2b3Zpd1c5X3gzbFItamNTc1pXWG9jSGlmTzZTbVJHMWVzc3pkYjBrbnNTRU8yVDVCUDFsRy1WdzlQMk96U3NNNmxJRnJJZGRKMlRCakNtdHhFdWxmQ01DcmoxME93Wm1CRW1JZmpOclJCY25ib0txTDF0QjNVeU5mRHk3a3ZIVmktb09pWjFfTG1VbmFhMXB3MUJZLXE5OEo?oc=5",
           "pubDate": "Sun, 06 Dec 2026 04:34:55 GMT",
-          "score": 1.6
+          "score": 1.35
         },
         {
           "title": "大摩：全球 AI 半導體需求成長快速 看好台積電、聯發科等23檔台股 - 經濟日報",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TQ3QzRFQ2VWR1OFE3V1EyNXdKUlZYT1RkY2ZobmdLX01uMmlabG9GSzZYYTdQMC1IanhoZWw3aVNoMDVtUy12Z1E0ZGkzRHA3WTFQZmdKcDFHUdIBX0FVX3lxTFBhY1pmTC1Ib2hrYWRaWjJvcTBYcHFoM1lYdTEwbVlUX29JYkt6TFNXT2FWZmgzLTdPU3doSUJlSGk0U1ktdjdyRjdyQ2lRX19RLWtRY0FIMzVjTEo4X0pj?oc=5",
-          "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT",
-          "score": 0.55
+          "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "score": 1
         },
         {
           "title": "記憶體概念股有哪些？記憶體原廠、控制IC、模組、封測四層台股一次看 - 數位時代",
@@ -84,18 +84,18 @@
     {
       "rank": 4,
       "theme": "機器人/自動化",
-      "score": 7.15,
+      "score": 7.7,
       "news": [
-        {
-          "title": "達明AI機器人進駐廣達德國廠！搶攻歐洲車用電子 導入ECU檢測產線 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxPdkR2OXZmNUFqS1ZMRWZTSmlIdmc5LTVHNkZJYlRwV0JGdTFGLWgtZVZxbHN5WEZFRlZkallQb0taQXAzcnk4QlZHTnBzcTZaRnRfS1dVOURxdjR0OTVMR3pZZmV4eGg5dGZaVlNPOUdNRnJUajFYcVIycXNNUzE0VFBEcUZTMHBhT3Z5WTFQU1U2YUNYZ0JoU0czYmFqUmhtY2FCTjZDdThFVmI4U0lGNHc5bW5NMFk5alJIZ29BRkJFTkYtM29QbHl2SzlrOTFOeHR6bEF3eXZDQWdVaGduZEVwLUZsdVN2eHZtVEZSemNnc0FOczZ6NzJvc2swWmhGaTQ2U0NoMmMwUkhyNVY1TDhYWUl3NjNqNUQxdlRsVE9IanVGWURZemN5QTJEbDZzWmJhLW5ROExESk05WFJZemlzYWNJWlFhOUU0LUh3ell3QVJENThfdzZ5cEZycWhNVnp3X3BjNXVXSERIU1l1bFlCdWxhVFNkbmxjaDRaN2RkWU9iLUpyVzhOOEFJZHduTDMzd2FXR083b3Zo?oc=5",
-          "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
-          "score": 0.55
-        },
         {
           "title": "AI機器人、車載鏡頭夯什麼？光學概念股，一文看懂AI「眼睛」供應鏈受惠股- 財經新聞 - PChome Online 新聞",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0dQYWJobmtuWENfbmlhcGdoZU9Wb2dIZnlNRHlyTlQ4d0xrdGFibmQzck5uSGZFWDRtYklTTWNXSEVwUU1ERF9tVFpZdUI3eWxzS2RhTUF4eWpHWFlDS2xGbV8wQlFRQ3B5LXNEaEJwSFp6dW9MWVloLWdoRXF4MzBadTZ4Z3M?oc=5",
           "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
+          "score": 0.55
+        },
+        {
+          "title": "達明AI機器人進駐廣達德國廠！搶攻歐洲車用電子 導入ECU檢測產線 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxPdkR2OXZmNUFqS1ZMRWZTSmlIdmc5LTVHNkZJYlRwV0JGdTFGLWgtZVZxbHN5WEZFRlZkallQb0taQXAzcnk4QlZHTnBzcTZaRnRfS1dVOURxdjR0OTVMR3pZZmV4eGg5dGZaVlNPOUdNRnJUajFYcVIycXNNUzE0VFBEcUZTMHBhT3Z5WTFQU1U2YUNYZ0JoU0czYmFqUmhtY2FCTjZDdThFVmI4U0lGNHc5bW5NMFk5alJIZ29BRkJFTkYtM29QbHl2SzlrOTFOeHR6bEF3eXZDQWdVaGduZEVwLUZsdVN2eHZtVEZSemNnc0FOczZ6NzJvc2swWmhGaTQ2U0NoMmMwUkhyNVY1TDhYWUl3NjNqNUQxdlRsVE9IanVGWURZemN5QTJEbDZzWmJhLW5ROExESk05WFJZemlzYWNJWlFhOUU0LUh3ell3QVJENThfdzZ5cEZycWhNVnp3X3BjNXVXSERIU1l1bFlCdWxhVFNkbmxjaDRaN2RkWU9iLUpyVzhOOEFJZHduTDMzd2FXR083b3Zo?oc=5",
+          "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
           "score": 0.55
         },
         {
@@ -109,7 +109,7 @@
     {
       "rank": 5,
       "theme": "車用電子",
-      "score": 5.5,
+      "score": 6.05,
       "news": [
         {
           "title": "自駕車如何看路？ADAS是什麼？自動駕駛分級、車用感測器概念股、車用電子供應鏈一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
@@ -118,15 +118,15 @@
           "score": 1.65
         },
         {
-          "title": "達明AI機器人進駐廣達德國廠！搶攻歐洲車用電子 導入ECU檢測產線 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxPdkR2OXZmNUFqS1ZMRWZTSmlIdmc5LTVHNkZJYlRwV0JGdTFGLWgtZVZxbHN5WEZFRlZkallQb0taQXAzcnk4QlZHTnBzcTZaRnRfS1dVOURxdjR0OTVMR3pZZmV4eGg5dGZaVlNPOUdNRnJUajFYcVIycXNNUzE0VFBEcUZTMHBhT3Z5WTFQU1U2YUNYZ0JoU0czYmFqUmhtY2FCTjZDdThFVmI4U0lGNHc5bW5NMFk5alJIZ29BRkJFTkYtM29QbHl2SzlrOTFOeHR6bEF3eXZDQWdVaGduZEVwLUZsdVN2eHZtVEZSemNnc0FOczZ6NzJvc2swWmhGaTQ2U0NoMmMwUkhyNVY1TDhYWUl3NjNqNUQxdlRsVE9IanVGWURZemN5QTJEbDZzWmJhLW5ROExESk05WFJZemlzYWNJWlFhOUU0LUh3ell3QVJENThfdzZ5cEZycWhNVnp3X3BjNXVXSERIU1l1bFlCdWxhVFNkbmxjaDRaN2RkWU9iLUpyVzhOOEFJZHduTDMzd2FXR083b3Zo?oc=5",
-          "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
-          "score": 0.55
-        },
-        {
           "title": "AI機器人、車載鏡頭夯什麼？光學概念股，一文看懂AI「眼睛」供應鏈受惠股- 財經新聞 - PChome Online 新聞",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0dQYWJobmtuWENfbmlhcGdoZU9Wb2dIZnlNRHlyTlQ4d0xrdGFibmQzck5uSGZFWDRtYklTTWNXSEVwUU1ERF9tVFpZdUI3eWxzS2RhTUF4eWpHWFlDS2xGbV8wQlFRQ3B5LXNEaEJwSFp6dW9MWVloLWdoRXF4MzBadTZ4Z3M?oc=5",
           "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
+          "score": 0.55
+        },
+        {
+          "title": "達明AI機器人進駐廣達德國廠！搶攻歐洲車用電子 導入ECU檢測產線 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxPdkR2OXZmNUFqS1ZMRWZTSmlIdmc5LTVHNkZJYlRwV0JGdTFGLWgtZVZxbHN5WEZFRlZkallQb0taQXAzcnk4QlZHTnBzcTZaRnRfS1dVOURxdjR0OTVMR3pZZmV4eGg5dGZaVlNPOUdNRnJUajFYcVIycXNNUzE0VFBEcUZTMHBhT3Z5WTFQU1U2YUNYZ0JoU0czYmFqUmhtY2FCTjZDdThFVmI4U0lGNHc5bW5NMFk5alJIZ29BRkJFTkYtM29QbHl2SzlrOTFOeHR6bEF3eXZDQWdVaGduZEVwLUZsdVN2eHZtVEZSemNnc0FOczZ6NzJvc2swWmhGaTQ2U0NoMmMwUkhyNVY1TDhYWUl3NjNqNUQxdlRsVE9IanVGWURZemN5QTJEbDZzWmJhLW5ROExESk05WFJZemlzYWNJWlFhOUU0LUh3ell3QVJENThfdzZ5cEZycWhNVnp3X3BjNXVXSERIU1l1bFlCdWxhVFNkbmxjaDRaN2RkWU9iLUpyVzhOOEFJZHduTDMzd2FXR083b3Zo?oc=5",
+          "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT",
           "score": 0.55
         }
       ]
