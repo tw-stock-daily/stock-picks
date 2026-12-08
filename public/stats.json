@@ -1,10 +1,10 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-08T11:05:27.758Z",
-  "range": "2026-02-05 ~ 2026-12-08",
-  "totalHistoryFiles": 291,
-  "validPickDays": 234,
-  "totalSamples": 376,
+  "generatedAt": "2026-12-08T23:57:18.763Z",
+  "range": "2026-02-05 ~ 2026-12-09",
+  "totalHistoryFiles": 292,
+  "validPickDays": 235,
+  "totalSamples": 379,
   "d1": {
     "samples": 373,
     "wins": 178,
@@ -36,14 +36,14 @@
   },
   "dailyHit": {
     "tp1": {
-      "days": 234,
+      "days": 235,
       "hitDays": 123,
-      "hitRate": 0.5256410256410257
+      "hitRate": 0.5234042553191489
     },
     "tp2": {
-      "days": 234,
+      "days": 235,
       "hitDays": 112,
-      "hitRate": 0.47863247863247865
+      "hitRate": 0.4765957446808511
     }
   },
   "details": [
@@ -6799,6 +6799,60 @@
     },
     {
       "date": "2026-12-08",
+      "pickDate": "2026-12-08",
+      "symbol": "3022",
+      "name": "威強電",
+      "entry": 80.6,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 83.02,
+      "tp2Price": 84.63,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-09",
+      "pickDate": "2026-12-08",
+      "symbol": "6166",
+      "name": "凌華",
+      "entry": 102.5,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 105.58,
+      "tp2Price": 107.63,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-09",
+      "pickDate": "2026-12-08",
+      "symbol": "1477",
+      "name": "聚陽",
+      "entry": 274,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 282.22,
+      "tp2Price": 287.7,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-09",
       "pickDate": "2026-12-08",
       "symbol": "3022",
       "name": "威強電",
