@@ -1,22 +1,16 @@
 {
   "version": "v3.9.2",
   "tradeStyle": "資金流強勢版v3.9.2",
-  "generatedAt": "2026-12-12T14:23:54+08:00",
-  "asOfLocal": "2026-12-12T14:23:54+08:00",
+  "generatedAt": "2026-12-12T22:57:54+08:00",
+  "asOfLocal": "2026-12-12T22:57:54+08:00",
   "date": "2026-12-12",
   "marketState": "weak",
   "hotThemes": [
     {
       "rank": 1,
       "theme": "AI伺服器",
-      "score": 36.3,
+      "score": 32.1,
       "news": [
-        {
-          "title": "AI伺服器爆發搶光產能 高階PCB載板缺貨交期拉長至一年 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWVZya1VZaEhYb0RYT0JZNEVhaFhZNnBmSTBOY1lmeWVqejVLTmg3WUZ0dlVvX1VaRzNIWlVRVlY0X295eWxVWlMzbXhaYXpQMVRPcEF2N1otTUxqOUxyYjJ3LXhjSnJ0c0s4bmFESWVuX1JJS0Fjd0t1WDJnMHVtbXE0bnlXbHB1QmFacmhXMXdNU1BQTEZCcENrVDY0aFZRUnNRZTJLLVJJQ1NCOEpLbnlFT3hPUUhIYndWQVpkSXhuTFNIMnRHQlV4OHBaMFFOQ1FOWDJWYl9Sbmc4UHBxbXRlaWw0OWJqbUFpSk1xV3V0d3NTWEx4bHkzMHN3ak1WMlhNRFE1T1pyNzlheVY4S05ITHlLUTQ0Y3Y4NU9QRDU3d201YWc3RGVTc0x5ZlM1U2w1VGpBSDA1UUx5Y3VfN0lSeEtvcEU4bmcyQ3JuU184cmZkX0VtbGZDY2J3SHN1?oc=5",
-          "pubDate": "Sat, 12 Dec 2026 05:33:51 GMT",
-          "score": 3.2
-        },
         {
           "title": "輝達（NVDA）重查台灣出貨，AI 伺服器若晚交誰墊錢？ - 口袋證券",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Jczd5VVBmSXRVeWVFSGtzRmRpLWJwN0c2TDJ2MTBuRUR4OFlvc0FyekxiMmd6YzNIRjZYSDJKZUtzMUxzMWhyVkpkSGc3SmpjWmxZMllaTlBKOXpORVNsRjctWE9FZw?oc=5",
@@ -24,17 +18,23 @@
           "score": 1
         },
         {
-          "title": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQTTllbXExZzg2UnNodW9SS0FhampPU0VZN0YxQ2xvVzlPOENCckM4dUJtSzl2RkRRdzBjbGc1azQ5aHlCX3JTUnZfTm9TdGNXNnJJcVVFRmJzbWJfSGV4T0w2Y09Sd0dTRXhrdEw0OTRHcTc3RWN5TDhRRXBpS2Vjakt4ZnJ2dlk0WmtMZ2pQd0JWUjViX1BPYWRuM0N5dWY0VE0xREliVUNoSTZQUzZ4ZnZ4Q1JWQjVydHdVNEQwRGhkQ25WQWhEY3VLSjdHRW1KOF9aSFc4dWlVTEloMTYxUnhBSXRfRFlodHJPcFF6Ukk2YUNOS2JjOU5uWDY0RGFGVlV0NXhlVkxvT3RXVmRYU19YM0lheTJwSmZuVjNLcDBrQmJNRlVxbHZ1a2NUNTI3TVR1cXM1REhkUHE4cFNHcmFVRFRqY29LTWdoZGkzeDFhdHRaMC11dkU5aUtSeXhzenpWN0loeW02RFVRYXFVSVY5SGpUbk1RSDViemYwOHRESXNrZGFZQW5nTVZlMWdTeFBiejR1MWx2dHAydjQ0MnNNYzhRWmdQZzA4OS1BeExsSWhJWmwta2toOG9YMjhtX1o1MW81WVNxVHRGOFF2MnBGbkRua1RFLWlIRTdaVTh2UU1RaGhLakJZSllwRWRva2ZUaW5fSzQ4T3REZmdjejhHNnZpTGFzbU9XOGZ3X2ZPc0JKQXM2b3ZLYnRqMXVXQmFIbV9mU0tfbWMzcG1MdVpReGVwOERzWkxHZkdtRTdVZ1ZETTRjd09YNEVSMVhVVThqLVpiRU1oOHltVExPaE0yU0lyWlFUUjQyeUxGdnp1eTFzTkdVc2tpOTBhZnpCZTR5QlNxcw?oc=5",
-          "pubDate": "Fri, 11 Dec 2026 13:45:18 GMT",
-          "score": 2.7
+          "title": "AI伺服器爆發搶光產能 高階PCB載板缺貨交期拉長至一年 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNWVZya1VZaEhYb0RYT0JZNEVhaFhZNnBmSTBOY1lmeWVqejVLTmg3WUZ0dlVvX1VaRzNIWlVRVlY0X295eWxVWlMzbXhaYXpQMVRPcEF2N1otTUxqOUxyYjJ3LXhjSnJ0c0s4bmFESWVuX1JJS0Fjd0t1WDJnMHVtbXE0bnlXbHB1QmFacmhXMXdNU1BQTEZCcENrVDY0aFZRUnNRZTJLLVJJQ1NCOEpLbnlFT3hPUUhIYndWQVpkSXhuTFNIMnRHQlV4OHBaMFFOQ1FOWDJWYl9Sbmc4UHBxbXRlaWw0OWJqbUFpSk1xV3V0d3NTWEx4bHkzMHN3ak1WMlhNRFE1T1pyNzlheVY4S05ITHlLUTQ0Y3Y4NU9QRDU3d201YWc3RGVTc0x5ZlM1U2w1VGpBSDA1UUx5Y3VfN0lSeEtvcEU4bmcyQ3JuU184cmZkX0VtbGZDY2J3SHN1?oc=5",
+          "pubDate": "Sat, 12 Dec 2026 05:33:51 GMT",
+          "score": 3.2
+        },
+        {
+          "title": "2026 航空股有哪些？營收再創同期新高？國際油價回落、AI 伺服器空運需求升溫，華航、長榮航與星宇航空等概念股一次看 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMitgVBVV95cUxQX2daaWNJMDUxd1EzbTFxY0ttRXE4NXE5RWttamhvNVZ1WlplRXBrNkhBcWtfTS1FNno5bWRHRmJPMXc4X3VnTllYb3plM01NUGp6Y2M0bWdyNjd5TjN5V2dQWjNPcWFpdExqNnNZSlhoNlhrTjRaOUo5V0VxUWNUQ1ZpN3NxYWtIUFpja1NNcWpuaFl6UElZbUdmM3ItVkluaExNWDZyZ1pFYUV3X2Z0VlZkb0ppR3lhWXRaaDVQNlUzX2VUWkQtQS1qZldtX1NXOXZpdU91Y0pjaUk5Y0hyLTlPSVNmZ2JrTVRnTzN1VlB4cHN3NVUxck1wT2FHVmg0ZUZVaXl1alBPVjg5UjQxTjdxUWJwT3FkdWh5YnhnRXFGX0NwVklDVDQwUU5FUjMwM25lUEtyekxPNlBRZ3ZFR3FsMlB6WHZ4SERYbzZJVzlwZFlISmo1OGl5M3RnSlFTMmM3OG1WNEo2SXFHWTVYSElxWFBqdmhTR2tvUXo2MEpGaTVBcVNjSDJNTTZPRDNEVW0yR21ySmt0ZHF1RHJMRktINzB1MXY5OVJOV3pVN0MwdTNPLTdMOVhHaGVjU1I5aXl2TV9kLTVNUkJVNXBkN19OOG0xVDlHNGlFZkNITFRUWVk1TzdRN0ljclFpU0NjWFN0bHN2ZWNRbmJhOW1kSG5MdV9WNTBVcDkta2JGOVBJd1JLbWl1Y1JiUlM5UVE4Y1UtOE8tcXR1R2RfbF80aDlncUVUWmtQazNxR1JPTGsxQWQwekFHYU5xSG90TVNwX3hkd2RMdzdfSU5keFpLdy1pb29lRlpoSkNlbEZITmxJclMyYk1jX2tFUi1KaTNib05mcHJWdmdHSC1VSklWS0lnZG1BRjdkekhUVTN5em93aFpmaWdmZ003MnExbHk3d1g4REln?oc=5",
+          "pubDate": "Fri, 11 Dec 2026 06:37:21 GMT",
+          "score": 1.15
         }
       ]
     },
     {
       "rank": 2,
       "theme": "CPO/光通訊",
-      "score": 25.75,
+      "score": 23.85,
       "news": [
         {
           "title": "矽光子CPO是什麼？蘋果帶動題材再起？2026矽光子概念股與光通訊產業鏈一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
@@ -46,20 +46,20 @@
           "title": "光通訊逆勢走強！蘋果招兵買馬引爆矽光子行情，14檔概念股、2檔個股解析 - CMoney投資網誌",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Oa3lqdkUzYi1VM0hlNHpQN3lMalhSQ2dvRi00LU9wdXN2ZEM5NVVxV2RqTUJTd19fZS13eDNZVURDUTgzeGVxNTRTQXJjYkxOcWp0eTAzR1NLMWNJU1hFNkpubEJBYXgzVWVRX2drYlBTLTFiTUh2UU1zcVBwZw?oc=5",
           "pubDate": "Wed, 09 Dec 2026 07:34:11 GMT",
-          "score": 2
+          "score": 1.6
         },
         {
-          "title": "訊芯衝刺AI光通訊商機 NPO與CPO明年下半年放量 - 自由時報",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5GMHl2cTF2VDk3anZaWHVoblFOLW15WmhvU0k0blBkUkFKUm9ZOEJLTXJlSEtQY3VYUGtzaDlYX21pU0pYT2JlTFh0bEZwNHJpMi02aDBOM1o?oc=5",
-          "pubDate": "Fri, 11 Dec 2026 09:34:32 GMT",
-          "score": 2.7
+          "title": "〈久陽進軍半導體〉布局次世代光通訊雷射光源晶片設計 鎖定ELS、CPO等應用 - 鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41RTVqRHp3eFZYQVpnRjJFal93eVNfb0hhM0Rmajk3dHlfbGV6cXNBUDNZdFgwOW1oVVMwRENWNTktWGNoMEZvamhXbUlqbms?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 05:21:44 GMT",
+          "score": 1.6
         }
       ]
     },
     {
       "rank": 3,
       "theme": "半導體",
-      "score": 19.35,
+      "score": 20.65,
       "news": [
         {
           "title": "台股今開盤慘了？財經達人驚揭「週末3大鬼故事」 - Yahoo股市",
@@ -76,21 +76,21 @@
         {
           "title": "大摩：全球 AI 半導體需求成長快速 看好台積電、聯發科等23檔台股 - 經濟日報",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TQ3QzRFQ2VWR1OFE3V1EyNXdKUlZYT1RkY2ZobmdLX01uMmlabG9GSzZYYTdQMC1IanhoZWw3aVNoMDVtUy12Z1E0ZGkzRHA3WTFQZmdKcDFHUdIBX0FVX3lxTFBhY1pmTC1Ib2hrYWRaWjJvcTBYcHFoM1lYdTEwbVlUX29JYkt6TFNXT2FWZmgzLTdPU3doSUJlSGk0U1ktdjdyRjdyQ2lRX19RLWtRY0FIMzVjTEo4X0pj?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
-          "score": 0.8
+          "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+          "score": 1
         }
       ]
     },
     {
       "rank": 4,
       "theme": "PCB/載板",
-      "score": 13.3,
+      "score": 13.05,
       "news": [
         {
           "title": "台股庫藏股潮來了！欣興、信驊等 100 家備妥 4,956 億元銀彈進場護盤 - Yahoo股市",
           "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxQOXAwUVJlQm42ZUc3T21rSXhqcjVXSHdUUHQycDdMQk9fVVdqRmRMYzlxbVlCdWxrMEZ1SERLTEFHTnVJSTg0em5aODJOX3RuQm1zYjNld1VpQWk1RUgxQmJGVHBwLVMyaDRLd01vMkRuU2VRZElNR3o5RFhzcXhHaDlqR0tWdVZPMUIxTVFnM09LUldtTnlLTm1hSGl0N3hmOEFJNjdMNzNFRVFDLTBMYzR1U3E3Z1RtVl9ZRnZKMGNlNXp0ZVdVZjdEN3ZBQ2pCbXdVLU1JV3dVdzIyMlNUUjFadnoweHJrOUQ1WkZtWldRd1h2RTdPaHpaY2dxdndQUjc1cjFRUDRPd0M2cEk5ZE5sb1VGZWs2RUg3cFJR?oc=5",
           "pubDate": "Fri, 11 Dec 2026 22:13:50 GMT",
-          "score": 1.6
+          "score": 1.35
         },
         {
           "title": "台股重挫1773點！ 台積電跌百元 PCB重災區逾10檔跌停 - Yahoo股市",
@@ -109,13 +109,13 @@
     {
       "rank": 5,
       "theme": "機器人/自動化",
-      "score": 7.2,
+      "score": 7.05,
       "news": [
         {
           "title": "今日漲停股｜AI零組件與機器人族群搶鏡，台玻、佳能、事欣科亮燈1210｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPWk94YlZoVGxNcVpEWHRhbHJNbVBrZWFGc3ExMklrUlJvallROE5FVDNoNTZ2bkxrLUIzWU5JbjNiMEtvMUNEeWp5a1BWU1prc1h2aVA4Vl9FSFRmcUpHSWhIekp0UTN0ZjZxdm1vNGpwWHA0bmx4TEZqTDVNbEtiTl90eGgwc0xMMFhjdGlhbUlsdkNhSXhBalZtUlFkZllOTF9oZmVHcW53ODRhdlNxMDFybXVUUlh0bUx2eXRfcHlCZFV3SmNkSXRrcWJqVUhRMU5kQm5jczNhRmR6SVBGZnptRGxzQ0gxME1RNWxZSmUxY2h3RVU1Q3BSbS1ucjNVa2xQN1ZhdW93cmJUbE5lQVZPUDl1dklKY3Zkejk4dXhrQkp5VTJmazlYUUFBY2ctRU55U3JkeC1STkxMS1lDV2dLWkFKYkFvYTBJdTFSRXBSMGREdUlkRDNuM3l4enU2UWstdF93dE9xdXhSa0xJdGpTbmVFR24yNElVc3YydVc1WU50MGZwdmp6NXBjVGp6ZGFBWElwNUZTejV2MFNub1o4RTlBdm55TmEydlhXRWdqRUZ2TmZzQmxnVTI?oc=5",
           "pubDate": "Thu, 10 Dec 2026 07:59:04 GMT",
-          "score": 1.15
+          "score": 1
         },
         {
           "title": "AI機器人、車載鏡頭夯什麼？光學概念股，一文看懂AI「眼睛」供應鏈受惠股- 財經新聞 - PChome Online 新聞",
