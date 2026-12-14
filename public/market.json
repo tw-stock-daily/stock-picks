@@ -1,6 +1,6 @@
 {
   "version": "market-v3.9.1",
-  "generatedAt": "2026-12-13T21:41:18+08:00",
+  "generatedAt": "2026-12-14T12:10:12+08:00",
   "signal": {
     "state": "bad",
     "label": "🔴 偏弱",
@@ -30,7 +30,7 @@
     "nightFuture": {
       "symbol": "WTX&",
       "name": "台指期近一",
-      "price": 37301,
+      "price": 37278,
       "change": 0,
       "changePct": 0,
       "source": "Yahoo Taiwan WTX& page"
