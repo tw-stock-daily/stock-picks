@@ -1,40 +1,36 @@
 {
-  "version": "market-v3.9.1",
-  "generatedAt": "2026-12-16T19:50:39+08:00",
-  "signal": {
-    "state": "bad",
-    "label": "🔴 偏弱",
-    "text": "美股或台指期訊號偏弱，短線操作需保守。"
-  },
-  "us": {
-    "sp500": {
+  "generatedAt": "2026-12-16T19:02:55.807Z",
+  "asOfLocal": "2026-12-17 03:02:55",
+  "signalDate": "2026-12-16",
+  "stale": false,
+  "signal": "caution",
+  "label": "🟡 震盪",
+  "sources": {
+    "usMarket": {
       "symbol": "^GSPC",
-      "name": "S&P 500",
-      "price": 6893.46,
-      "previousClose": 7257.08,
-      "change": -363.62,
-      "changePct": -0.0501,
-      "source": "Yahoo Finance chart"
+      "last": 6973.93017578125,
+      "prev": 6893.4599609375,
+      "change": 80.47021484375,
+      "changePct": 1.1673414410142766,
+      "lastDate": "2026-12-16",
+      "lastTs": "2026-12-16T22:30:00+08:00",
+      "ok": true,
+      "error": null
     },
-    "nasdaq": {
-      "symbol": "^IXIC",
-      "name": "NASDAQ Composite",
-      "price": 23106.43,
-      "previousClose": 24026.11,
-      "change": -919.68,
-      "changePct": -0.0383,
-      "source": "Yahoo Finance chart"
+    "nightProxy": {
+      "symbol": "^N225",
+      "direction": "down",
+      "last": 58198.2109375,
+      "prev": 58683.55859375,
+      "change": -485.34765625,
+      "changePct": -0.827059005759905,
+      "lastDate": "2026-12-15",
+      "lastTs": "2026-12-15T08:00:00+08:00",
+      "note": null,
+      "ok": true,
+      "error": null
     }
   },
-  "taiwan": {
-    "nightFuture": {
-      "symbol": "WTX&",
-      "name": "台指期近一",
-      "price": 36997,
-      "change": 0,
-      "changePct": 0,
-      "source": "Yahoo Taiwan WTX& page"
-    }
-  },
-  "note": "美股以 S&P 500 為主，台期夜盤以 Yahoo 台指期近一 WTX& 為參考。"
+  "message": "美股與夜盤訊號不一致（美股上漲 / 夜盤下跌），今日盤勢可能震盪：建議分批、降低槓桿與部位。",
+  "note": "夜盤目前先用 ^N225 作為穩定 proxy；後續可替換為台指期夜盤更精準資料源（不影響個股推薦）。"
 }
