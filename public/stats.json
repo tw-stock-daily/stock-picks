@@ -1,8 +1,8 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-16T11:51:21.195Z",
-  "range": "2026-02-05 ~ 2026-12-16",
-  "totalHistoryFiles": 299,
+  "generatedAt": "2026-12-16T21:34:24.360Z",
+  "range": "2026-02-05 ~ 2026-12-17",
+  "totalHistoryFiles": 300,
   "validPickDays": 235,
   "totalSamples": 355,
   "d1": {
@@ -16,9 +16,9 @@
     "winRate": 0.5098591549295775
   },
   "d5": {
-    "samples": 354,
+    "samples": 352,
     "wins": 148,
-    "winRate": 0.4180790960451977
+    "winRate": 0.42045454545454547
   },
   "tp1": {
     "label": "+3% within 5 trading days",
@@ -6391,10 +6391,10 @@
       "entry": 534,
       "d1Close": 518,
       "d3Close": 485.5,
-      "d5Close": 495,
+      "d5Close": null,
       "d1Win": false,
       "d3Win": false,
-      "d5Win": false,
+      "d5Win": null,
       "tp1Price": 550.02,
       "tp2Price": 560.7,
       "d5HighMax": 544,
@@ -6409,10 +6409,10 @@
       "entry": 45.6,
       "d1Close": 44.900001525878906,
       "d3Close": 40.150001525878906,
-      "d5Close": 36.849998474121094,
+      "d5Close": null,
       "d1Win": false,
       "d3Win": false,
-      "d5Win": false,
+      "d5Win": null,
       "tp1Price": 46.97,
       "tp2Price": 47.88,
       "d5HighMax": 45.20000076293945,
