@@ -1,15 +1,15 @@
 {
   "version": "v3.9.2",
   "tradeStyle": "資金流強勢版v3.9.2",
-  "generatedAt": "2026-12-17T05:33:50+08:00",
-  "asOfLocal": "2026-12-17T05:33:50+08:00",
+  "generatedAt": "2026-12-17T14:18:15+08:00",
+  "asOfLocal": "2026-12-17T14:18:15+08:00",
   "date": "2026-12-17",
   "marketState": "weak",
   "hotThemes": [
     {
       "rank": 1,
       "theme": "AI伺服器",
-      "score": 42.15,
+      "score": 36.15,
       "news": [
         {
           "title": "台指期結算日上沖下洗2099點！台股翻紅收復3萬6 股王股后亮燈領千金股上演逆轉秀｜Yahoo財經掃描 - Yahoo股市",
@@ -18,30 +18,49 @@
           "score": 1.35
         },
         {
-          "title": "鴻海、廣達、緯穎、技嘉、英業達5大伺服器股獲利比一比 法人看好這2檔 - Yahoo新聞",
-          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSGVWdWhxRVc0VTZ0UEs1NVFrWXQ1U0JZN3dscmIxcUU2VnJhYUY5SlNnUmxhMHBWWktnNnd2Q2N3YzNjb3EzWm5QQ1VfcFZsaWtncjM1S3NoRjhNMGFrOTk1d3AyWHp4U3JaWTRCMjhLYk1oWG1tZ3JWLWswS2FwUDRfSVFxejJMYWNtU0ZqWUZKb2U3ZDZjYjAxOWtJOXl0a0VzSXRWQ0Q0enNPeUdaeVpQb1Z6dWNiNTd5aG1fOC01MTBqZUVXaEdLYU5VTl9aMEF3MnNMbVAzQzl3LWpWdVRvYnk2QTNTcGVQY292X3d0MUROV1QxTUlnNHcyVE5MR1Nyb2o5SzVhbHJSZ0hlczJSVjFhenhvR0otTFBCelJ3eUJhbXJreW0tNWxwWVpXMnNscndyU1dtcktQSlE?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 19:05:00 GMT",
-          "score": 1.6
+          "title": "【12:38 即時新聞】嘉澤(3533)亮燈漲停，高價股買盤聚焦AI伺服器題材 - CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWJaV0lrVmJsOFU2bERlRV9NWWsxS1VicWVLS0EyM3Z6TUNjYkhEVFNWak9pbmpTX2phM3lIbXBoMjZxbFNrblUzdWZJemlabVV4Nm5vVmVKM2dJVHlqdU1ocWRHSjJDQlBFbU1jeGYtWktwY3NzeWR2R3BSWjJrdE11Zl9ISXdEZXJFU09n?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 04:40:35 GMT",
+          "score": 3.2
         },
         {
-          "title": "2026 航空股有哪些？成台股資金避風港？國際油價回落、AI 伺服器空運需求升溫，華航、長榮航與星宇航空等概念股一次看 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMitgVBVV95cUxNUl9xdFBieUpGaTdqcFFpQWs5SkhnS3BzYnZQUkR0ajd6c1ZwSEZOM240cENCdlJmRzVxeXpOcG1LLWxTVFVPRmM1c2Q4VGtMYWpLUWNMX2xMejlxV01tdjNuWjJlTnl5SFZhdzdDajA0YlVoYUlmamxpdTJ4cW9IZm5xWGI2d2prUXVsempScmtUNm1ldUhvOElkZS1HU2I0cF92ZUpCMF9sVmU4Wm52TXdUWE9OdWhkeEpzbEZjcERsRnY5Q3dkV1pkNkVXMlFqaHFybkZacVZKMHFfSUJnN3FEWVBJWEFPcmlsVTNSeHE2bXhPMVBJMzBELTVsLWpaMFhfT1VIUUpDb2pTcC1GTWxQakEwWmZoWUFUbUc1dGF3OGExQXc1TTZ6dDBmQmI5SUlSdklNNURMS19iUGVzb1NsM2N5Q3Vxdi1RaF9ucW1zWUhnSE9SVmhLSTRjNlYtLWF5VnN6WUo3NTh2anMwMEJuenhtWm1EYXZ0ZGM1UFVBUjBfZjg5M2dJVExfWHNUWVYzUGg1TlpHekJlNXJoQ3FXVUxtbkVmeTNmQ3VzUzQxeGdTVi00emFZZ3JmNnNERUswTG1JYlU3NjBNeTg0Y2hwMkFZcWZHOElEOUNpMFl1NDRhOUxBSC1sVWdoc3Y4cXJ1ejJ3bXRUS1psNVZRMzhyemJER090bGRYLWtWLXJuWTNkdzdoZkc5VjJqQW9sUDN2dFdXV2tLRVpqb19nVHhHc2V2NTRKV3NpcW8yODlzWGtGS0pXXzVKRkNlSjUyTUpWR1NnNXVER2dva1NiZ1h5RkVLazBFdFVIZHJCUVk4SlV4MHZwa2NRdDcwcnJLUmtwcGw5V3pUVUhtSjctMWNDLXhIN2xlSmlGR3Z4VWF2MDhWN2VEcFVNeV9ubF9kMlNoM2Rn?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT",
-          "score": 1
+          "title": "台積電飆3.5%！台股狂噴近1300點攻破38K 記憶體與AI伺服器大漲 - 知新聞",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HNk10MnBLbEx4d0k2dDl3dnl4cmh6T19YWmZyckozYURCVVJNQy1kYmZhZXpoX0FRN1RoaFJnN2hKZk5RZGJqWVF3WEJWU0ZLUmQ4am1oS21PYzlYWnpVTmVJekNqR0NvU1RER2ZfSQ?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 01:10:00 GMT",
+          "score": 3.2
         }
       ]
     },
     {
       "rank": 2,
-      "theme": "半導體",
-      "score": 24.2,
+      "theme": "CPO/光通訊",
+      "score": 20.7,
       "news": [
         {
-          "title": "「狂拉2000點」台股破底翻！ 記憶體、面板全噴出 法人揭關鍵 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQY3NtNVp2OTRaREVNSUl4LXlLMnN2eVFLdU5SOGsxcTV1czFaMjVLaHo2LTBSdDN4a3hNalNZTmJPQXJUWXc0My1IWXRRd215cjBsd0hhcGhZODNVV2R3ZHE1YTZPUjRjOHYwVlk2cWpUdHh5UmljOVVtWEJGX0x3WHduV0JaY0dwb0ExTktrTXNENTVhcmhwNWtGTU1uUUVkSDg2R2JaTWduNTdVc2pMeWJoZUNXT2hScjI5Qm9mcHAzN2owQ1FfaWRIVnpVSEpWVFVsNlVWaXNpcFFyS1M5VWpQMG5KbkQ4cTlrbU1ZaTVqVjZ2c2hPNno1S2thb1RPNmdNeXlaR3NiWkZMc2l1WE1uVFJoTzNxdzhPTXdTRk9Mal9fdkRFalZXdjRRTnl2U0puWU9mTjFuSVBvd3FFZ0VJdzFZRGlVMXFBeHFCNFotR1ZGUk1wTjgxSFV6R193bHc?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 05:05:42 GMT",
-          "score": 1.35
+          "title": "矽光子CPO是什麼？蘋果帶動題材再起？2026矽光子概念股與光通訊產業鏈一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPazRmTnJLTXBiWHBENHFhbjRsOHg3N2dsV1RwOWdoaFdzQ0JJcVN3NFdfSzRBaVcwZjFacl9veDJNcVM0WnhCZnhMTF85UTdvREJqaG5xakk4ekFnUWlCNTFWR0VxZVEtT2NVQmhnZWdtY1c3el9SMEJsMUd2WlZlQ2EzY0R1b3hpOTZaQ21qZHU1S3piVFdNTE4weWg1SF9VVWhJcVl2TWlTRkhZWHBLNUd2alhmMFpYNm4wR01aVjQzQ2FLeGZmckp2bEtPbnE4bmRmLVFkM3FTX3cyZ3hQS2FpZGJ1RmVlSDFvdnBaT3dUUzh5RWFFdU5WR0kyV1lYLU44Vk5jaVdrSTZwWjctWVlBWE9uT0hkM0YzR2RNckstakdPbDZkYXZ6NkF6M0g0TnRPRzlrLXo1OGg5b1Blbk5rWWswUDRqWEc0Q3FCeGlkX2VvVkpHM3lPUHZyNERmV2UyQXcwT3NtRVpqdGozbXpzQjZSS1RvaGhXc01aRHVJdHVNTkJVMXhzVjhWNWF3VWlYZTBiWVNCSm9TcWg5aElzaDd5dXFyZEFQeGM0YWg4VVVKSk1mUjdzME5rNS1mbk1xTlFueXZicXdsZWtIanR2QTg2N0RzZjlNdDVieUVxbjlSM3FyZXdUNzI2enRW?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 01:17:10 GMT",
+          "score": 1.65
         },
+        {
+          "title": "【12/16 產業即時新聞】電子中游-通訊設備重挫 7.64%：光通訊與 CPO 概念股遭逢龐大賣壓調節 - CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPazBxek9Tb3FFOGpodlJaU1F3VHRjRlB3dU53UGV0c2xRaXd4djJyNnctQjFsMTdGSlNJSFlJTkphQ0hZaTJzWHdVTlU4U1NIUVV4bFBNWTJPSy0wVFpmUjdzaGtFZ25CY0hadE9KY0tpdnF1U0RDeUVTcmxvNEpWZTAyUk1lQW0xQlpDM1d3?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 01:30:12 GMT",
+          "score": 2.3
+        },
+        {
+          "title": "後年EPS上看近20元！「這大廠」搭上CPO商機　法人喊買目標價560元 - 三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IeDNtX2NXc09pQ05UQmM0X3BwX1VPTHN4MzhCX0lZNF9VNmFxc05WanRaVlprLTdkZlhZWVBpNFdJVnl1am11TtIBTEFVX3lxTE5jdFBFODNpdV83OWRtejdRdlphOGhoSkJkVjU3bEotLVNXVmtLblpNS0pHbVlxNlBBM2szWHV0VUttRGp2Nms2R0FyakE?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 18:01:00 GMT",
+          "score": 1.35
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "theme": "半導體",
+      "score": 20.2,
+      "news": [
         {
           "title": "台股今開盤慘了？財經達人驚揭「週末3大鬼故事」 - Yahoo股市",
           "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQVmU3dnBjcmlKcWNmU0pWdk9hOXBObXAxSEJ0MHB2WDVXSzVMRFlzdmU4bndxVmVIU2h0ckltSWJCNXY1UWU1Z0dBTnM2ZkQ3djg5cTl5dUt5TnFMN2JZdkJZeGRMbHRJb2JIeWdMYjVYU1VtbEczT09sM2JiWExKQUVWcGlJTlM3Mk92eE5IaC04S19aZDFqMUJWMjl2U3QxNksxY2Z6ZjZiaGl3YlV2Z3A5STdWNW91Q0U5UERpWmtlSmt2aUpFTVo3UW1WY3lDMHBfN3k2UTNKT0szYUhQNW5sV0RlODBxYmFMTEJmRV84dUtoeUE0YkZMWUpvZ0czZFpOUk5JdkgtQ19WNWxTYmptdktWaE1oQTZGVFVHOXB4M3dkbUhmd05GVmxCamgzTGVEaDZOemsxSTFOTDdhbm5QYw?oc=5",
@@ -49,72 +68,53 @@
           "score": 0.55
         },
         {
-          "title": "162萬股民快看！00919換股8進8出「這2檔記憶體」新入列 瑞昱、中信金、鈊象等遭剔除 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNdk9KMHJfaWFROWxyREJDdWVmbkwwaFpab1pEM3ZRQlRZYTFSSEFPVVJEMmxvNWpOZEhGaEdtR3JLQTI0eUhNY3VJQURwbVNpM2lHX25fRkEyR09nQ0FiV1RpY0lWV2lmVzg3cmh3QmFEZTkzemEtd3lUVXRYODkyaDBkTzNJZ2t5QTBVR1pXWTlsb3BxbzJZMUtMaTNwMlFrN1VvcWNTaGZTQm5xdEQ2emJKTTFvTWJKZ1RndXdLVE1CR0pEb1hkWkxIRHc2YnBxemFxZlp0V3NfeTM4emV4Mm53bURrMHZCOGxLUndmTjkxNEtfM3AxcDJIS19GX2tGc0g5c3pCOU5oNXNISEdqR01XaWkzcEZ4a1BNSi00MjdFdlhfSkRZY1lDYl8zaFZPR0RCUkRod25NVU5DOF9JcHc1LUlvRDZORG96MTBvZUdOa28?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 09:35:00 GMT",
+          "title": "台積電飆3.5%！台股狂噴近1300點攻破38K 記憶體與AI伺服器大漲 - 知新聞",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HNk10MnBLbEx4d0k2dDl3dnl4cmh6T19YWmZyckozYURCVVJNQy1kYmZhZXpoX0FRN1RoaFJnN2hKZk5RZGJqWVF3WEJWU0ZLUmQ4am1oS21PYzlYWnpVTmVJekNqR0NvU1RER2ZfSQ?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 01:10:00 GMT",
+          "score": 1.6
+        },
+        {
+          "title": "川普願擴大對陸晶片出口，台指期夜盤上漲935點-CMoney研究員發文 - CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMi1PUlhUNVVrbUItdU5OV2pLaWpXNEhGbS1TWXh1UE5hUElLMktGS0hQN19tQzkxTGxTb29mem4yX3pYem5xeFdYckZxdG5GYURHQnRVR0ZSTFhBY3BhODZHWmpMQnpCeGZMN3RZNEoyOHJVZEUtc3JXV1ZZVXJTRTBtUmNvRlptLXc?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 23:16:08 GMT",
           "score": 1.6
         }
       ]
     },
     {
-      "rank": 3,
-      "theme": "CPO/光通訊",
-      "score": 22.45,
-      "news": [
-        {
-          "title": "今日漲停股｜電子光電與矽光子領軍，光寶科、晶豪科、台勝科強攻漲停0824｜豐雲學堂2026 年 12 月 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxNMFBiYmtQU1NkQ3FEbzVhbEFGRER1ZnliUnlFdlFQT1ZOZ1NIY0FnQWJhc0lXVV9icUNLb2VLTk5VbC1zN2Q5UDJneV8yVTdCY0ppQ1RGRDNVNGJJOG1fT3g3RmV0bk5EUW1xbHdBNEpJUjE2ZkFIN2daRmlBMjkwOEg2TVByY2Z6LWM4TnRDSHlqbnVLQ0l2VzBTd1ZkcmYwbjQ5SjZwNk1LeTVPeGs1Tzk3RElwb3BzUFZJUzdnZEdCUkpBZTZnWEsxZE9xcGJ5SVR6U2x5eUtJV2JPN2RrdWN5TjRLSGpsLW5wcExyMDBWMkZBdnBlcVM0OGlmM09aVmdra1lSeHF5TVpIUWlIYjdVZWUxczlHaC1PcTBZc2I3ckRzQlcxN0NocFpmQ3ZsUGdSN3FjUXJPc0YtQ1UtbUdWWWJnVkc3U25KRHpMZUN4eVNzamNBcS1ZZUNiTzhmMF8xMlRXTjROYmIxM0ZTbmJ2QllTTXlONUJ3ZE1LVERwUEdSMXdqVUl5cWFOd1VGTDJUTmpUdkY0YkgydlVWOFR5Q1Eyb0Y0cUFwVDFjY2ZEZFBvelJ3Rnh6Qk1WTWhYYUczaDRGb3QzWURCaHlZN3pocklJSGd6NWYyNl9R?oc=5",
-          "pubDate": "Mon, 24 Aug 2026 07:03:08 GMT",
-          "score": 0.55
-        },
-        {
-          "title": "光通訊又倒了...華星光吞綠燈 聯亞、波若威也跌半根 分析師勸「先別接刀」 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQTzJ5QVNWUkZfYVNKSWJxY2duWEVZX25Jc040dFpwVzhnNmxVbTBNSkpzS1R5OGdKVVhYc05pblFXSW9LTlRxY0djcmNaRi1GV3VoMC1aLS1nWENnc3BPRE1zcDBjZERtY2RkMXVuMkJPTDRkcHplTVljVVlZemtIYkJMcXZTdk1fWHN5Rmt3N2pyYlJDZ2lUNjMxWnpSQmhtSFpfZFZ1aVliUkFpMmR3TExXTUpPRWlUWS1yd040a3lrcmZaUHotdlZfdldsVHhSTTVkeml1Z0VNT2FkRUp5NXNTZFM5bWV6S1h6dzJLOFdJWVRlR1VnNnM4THNMOHMwQnRMbDdXM2dyUy1TemE0YmNkQW40WVZUdlRGaWpqS2FJTld4enE0X0JWNVVSWk83OS1ablBkcHBQbklJWTNycGhjSWstSDA3NUZScGRxVnJNSFRScjBWVzRCc2JHZjY1NVFIU1phSHFybHFxcUVlZEVtQkZvTXl2Wm9yQXdINk00bnhMX0g1a2F2NjdRQXBDcHFXT2xKTUpvQWlla0dndkJjTE1NUkVhVTlCV3BYN3B4YkRqSlZ1dnBDcTBCMEt6OEltNWpNUjFHZEJkT1l2eklwVjdHVXN3ajk0RWFB?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 05:49:28 GMT",
-          "score": 1
-        },
-        {
-          "title": "【12/16 產業即時新聞】電子中游-通訊設備重挫 7.64%：光通訊與 CPO 概念股遭逢龐大賣壓調節 - CMoney投資網誌",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPazBxek9Tb3FFOGpodlJaU1F3VHRjRlB3dU53UGV0c2xRaXd4djJyNnctQjFsMTdGSlNJSFlJTkphQ0hZaTJzWHdVTlU4U1NIUVV4bFBNWTJPSy0wVFpmUjdzaGtFZ25CY0hadE9KY0tpdnF1U0RDeUVTcmxvNEpWZTAyUk1lQW0xQlpDM1d3?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 01:30:12 GMT",
-          "score": 2.7
-        }
-      ]
-    },
-    {
       "rank": 4,
-      "theme": "機器人/自動化",
-      "score": 7.75,
+      "theme": "PCB/載板",
+      "score": 18.3,
       "news": [
         {
-          "title": "投信揮史上最大刀！台股摔926點守住3萬6 軍工資安逆勢撐紅傘、機器人族群一起突圍｜Yahoo財經掃描 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOZC1GRHVLbVRncTJ5ZU9WQ213RU51ekh3LWx3eG94dnk4SjJGVmtpYkRGS2FFUEp6MlpnTE9CcFdSRkJOSXJEMUxSYm5KX3pKNGlrYUtvbUJodlJVZDJXQlhzc1F5NTNTUWJDSGxVRWRVVFVxUGxqZ0Jza2lUa04xcWtNcmxCR0RZSUNleGxjLXBvcDFZMGU2NnVVTDRwTmduOXRNaXB0YjJBRGk0Um8wdkw0aWNHNzNSUVZUc0FxakVYcVg2S0pBb1haVEhKQTFUejdzVDdibkF2OS1DSlJCM3lRZ1FKSnZOX01VTG5zMTE5NmwtQzkxSlpuNHlSeVZTaHR6T0s1SFFBcjNjeHRsVjJieEVXaUU4Si1uREE3eU5mUWFiMzlrUko0SndLZTd5LVgyeHRJa1lOZmFVU3hKUFZUTVk1ajdNR3FHZUFHN29WVUFJelFER3BGU1hNRkFQNVpQNUt3eW1RQ3pmNHRqSDBUMUFZdUMyYWZXa3VlbC16eE9Jd1BURmpGdldRSlNDczROd0ZYQlRJSFJxeDh3ZzlRN3RXZzBRQnBiMWY2ODhCRXhZT2Zud2tyU1NyQmpzVDZ1U2JKVkFaUDBLUk0tVDdybzY5a3ZsRlFDUzI5ZE9GeHFLR2FkMHFzcjVQWVJVN0xzTDFPeUljbFBFWEJqcTZfV2hERWVYSVRIV0ZyeEozSGlpa2kwMTRFUGdQMFdGaVBneEM4UV9tQzkwMHpSZU1IUDhzMkg0eWV1WGpTQUx0Z1kyTFV6VEtR?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 09:23:25 GMT",
-          "score": 1.15
+          "title": "《價值型投資 最新產業研究報告》聯茂 (6213-TW) 伺服器板材升級，銅箔基板營收創高 - 鉅亨網",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qUHBudUU1M2dCc2xtYWdkYXkxNU15cW9RYlcxbUtWY1hvS0hFdGNTaVNMZVhiSE11Y2lwSnN5NDFSQ0U2b2gwWmowMDlabjQ?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 03:28:33 GMT",
+          "score": 1.6
         },
         {
-          "title": "AI機器人、車載鏡頭夯什麼？光學概念股，一文看懂AI「眼睛」供應鏈受惠股- 財經新聞 - PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0dQYWJobmtuWENfbmlhcGdoZU9Wb2dIZnlNRHlyTlQ4d0xrdGFibmQzck5uSGZFWDRtYklTTWNXSEVwUU1ERF9tVFpZdUI3eWxzS2RhTUF4eWpHWFlDS2xGbV8wQlFRQ3B5LXNEaEJwSFp6dW9MWVloLWdoRXF4MzBadTZ4Z3M?oc=5",
-          "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
-          "score": 0.55
+          "title": "台股兩日低點暴拉3300點！台達電重返千元、PCB散熱股飆漲 4大法人揭反彈關卡：它估上緣38500點 - 旺得富理財網",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sSU5WT0hidFR3SU56U2U1UGNFeE5WSmE1VGR4U2pkdV9WclZVZm9Dak9yX1RFTjdkMTc3YkVvcTI4SnlqaklzLXQ5cEY5b0hYYVE5eXc3TTZoU0pIZnh4Uk5WQ09BMkVDbXc?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 04:32:33 GMT",
+          "score": 1.6
         },
         {
-          "title": "今日漲停股｜面板反彈與AI機器人逆勢發酵，大盤震盪爆出1.11兆，誠美材、GIS-KY、東台強勢鎖漲停 1104 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxNeGkxY3U3d1VzLUM2UWI0clplckRsaTg2TzlKNVFCM2FFUUM5Mm8zNURuSDJkYkhqeWJ2djZaeUtPOGJZWEVBeTRrTHNKb21zUk10akh0ZDgyeE5CemlKbG5qa3BPMEloalJlWEVIeWhOdm1hZjZOcVRXMVQ2c2czdTNhYkVYcVFnazFkVHVMUDA1TEdyRlhOUmE1WU93elJXSGd2a29ZYUF2TktKZklQX0IteFFJSEZOLTRudy10d3Zka1VuOHdzUHJGdUlPR0hOdml5T19qSVJVYnAyRXFEWDI0QlgwY0VPMFJweFJ1RGlIYmEwS2pNUVNEV0JObGRZanhTR2prWjkxZC1JZm14V2dhZkZTdXdnRTc0NHdadXVYdjdCZU45Tm5nQjJaY2Qwc0VNMEU5SXJoRkdRWWFwMjlNUndDTlpJOW1kUjR1Y1MzMzJIem54NEhxMkljeXhUd0R6Y09sR3Y5X0QyQWJSbzJXNi04d1ZCU1pnMlNNZXhORTdVTFF4WTY3dmFCVTFfbGYyUEhuU0RFTWFFNGZKWWIwc3Q0RFpCZjdxb0RCLWNXNERMTk5YdWFMOWVwR3p0TnFoeDdVaVB3TFNaWWtadmJTQ1libWFvSzl4cnJHRlNQSnB1bTE1VlFiVURkOVAyVlEyV1J4YmNoZmViOGIxRjFtMWVwT2lDbTVIWWhXLXRpSHFrNHdDZHk2bnlnU0g2dzhuRmNNS2tNOXdWNXVtTndsX285b0E?oc=5",
-          "pubDate": "Tue, 03 Nov 2026 08:00:00 GMT",
-          "score": 0.55
+          "title": "【12/17 產業即時新聞】PCB上游材料飆漲9.67%！玻纖布與銅箔迎來資金狂潮，AI伺服器需求點火爆發 - CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRGgyanlVUmdnWnh0bVU1c3E0M2RwZDdjNFVvaG5ULXlqYmh3SlZrTldDRjVkeHV1b0lMVV9ta2R2OHJHTW5ScWExMTNOcEJRNXI0WFUzc0RpNTB5bC14enpGdGZkZXpjVjBfT1BUUms2ZjdlUGlVNWVmbVZNSVVkTzM3UFZnM3JfbHJBTVBn?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 04:50:35 GMT",
+          "score": 1.6
         }
       ]
     },
     {
       "rank": 5,
-      "theme": "車用電子",
-      "score": 5.5,
+      "theme": "機器人/自動化",
+      "score": 6.05,
       "news": [
         {
-          "title": "AI機器人、車載鏡頭夯什麼？光學概念股，一文看懂AI「眼睛」供應鏈受惠股- 財經新聞 - PChome Online 新聞",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0dQYWJobmtuWENfbmlhcGdoZU9Wb2dIZnlNRHlyTlQ4d0xrdGFibmQzck5uSGZFWDRtYklTTWNXSEVwUU1ERF9tVFpZdUI3eWxzS2RhTUF4eWpHWFlDS2xGbV8wQlFRQ3B5LXNEaEJwSFp6dW9MWVloLWdoRXF4MzBadTZ4Z3M?oc=5",
-          "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
+          "title": "今日漲停股｜AI零組件與機器人族群搶鏡，台玻、佳能、事欣科亮燈1210｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPWk94YlZoVGxNcVpEWHRhbHJNbVBrZWFGc3ExMklrUlJvallROE5FVDNoNTZ2bkxrLUIzWU5JbjNiMEtvMUNEeWp5a1BWU1prc1h2aVA4Vl9FSFRmcUpHSWhIekp0UTN0ZjZxdm1vNGpwWHA0bmx4TEZqTDVNbEtiTl90eGgwc0xMMFhjdGlhbUlsdkNhSXhBalZtUlFkZllOTF9oZmVHcW53ODRhdlNxMDFybXVUUlh0bUx2eXRfcHlCZFV3SmNkSXRrcWJqVUhRMU5kQm5jczNhRmR6SVBGZnptRGxzQ0gxME1RNWxZSmUxY2h3RVU1Q3BSbS1ucjNVa2xQN1ZhdW93cmJUbE5lQVZPUDl1dklKY3Zkejk4dXhrQkp5VTJmazlYUUFBY2ctRU55U3JkeC1STkxMS1lDV2dLWkFKYkFvYTBJdTFSRXBSMGREdUlkRDNuM3l4enU2UWstdF93dE9xdXhSa0xJdGpTbmVFR24yNElVc3YydVc1WU50MGZwdmp6NXBjVGp6ZGFBWElwNUZTejV2MFNub1o4RTlBdm55TmEydlhXRWdqRUZ2TmZzQmxnVTI?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 07:58:12 GMT",
           "score": 0.55
         },
         {
@@ -136,205 +136,214 @@
   "alternates": [
     {
       "rank": 4,
-      "symbol": "3025",
-      "name": "星通",
-      "score": 49.163,
-      "baseScore": 59.163,
-      "instScore": 0,
-      "themeScore": 0,
-      "lastClose": 50.5,
-      "rsi14": 59.66,
-      "volRatio": 5.07,
-      "ma5": 47.66,
-      "ma10": 46.7,
-      "ma20": 44.42,
-      "atr14": 2.62,
-      "macdDif": 0.0257,
-      "macdDea": -0.848,
-      "macdHist": 0.8737,
+      "symbol": "3704",
+      "name": "合勤控",
+      "score": 74.563,
+      "baseScore": 65.383,
+      "instScore": 3.8,
+      "themeScore": 4.2,
+      "lastClose": 47.6,
+      "rsi14": 71.34,
+      "volRatio": 2.01,
+      "ma5": 43.75,
+      "ma10": 42.03,
+      "ma20": 37.95,
+      "atr14": 2.92,
+      "macdDif": 2.2694,
+      "macdDea": 1.1478,
+      "macdHist": 1.1216,
       "rs5": 0,
       "rs10": 0,
       "rsScore": 0,
       "falseBreakoutLike": false,
       "plan": {
-        "entryLow": 49.84,
-        "entryHigh": 51.02,
-        "stop": 46.83,
-        "tp1": 55.22,
-        "tp2": 57.84
+        "entryLow": 46.87,
+        "entryHigh": 48.18,
+        "stop": 43.52,
+        "tp1": 52.85,
+        "tp2": 55.76
       },
-      "tp1": 55.22,
-      "tp2": 57.84,
-      "stop": 46.83,
+      "tp1": 52.85,
+      "tp2": 55.76,
+      "stop": 43.52,
       "inst": {
         "windowDays": 5,
-        "asOfDate": "2026-12-15",
-        "latestDate": "20261215",
+        "asOfDate": "2026-12-17",
+        "latestDate": "20261216",
         "usedDates": [
+          "20261216",
           "20261215",
           "20261214",
           "20261211",
-          "20261210",
-          "20261209"
+          "20261210"
         ],
-        "sumTotal": 214,
+        "sumTotal": 2665,
         "sumForeign": 0,
-        "sumTrust": 0,
-        "sumDealer": -3,
-        "buyStreak": 2,
+        "sumTrust": 3,
+        "sumDealer": 444,
+        "buyStreak": 1,
         "foreignBuyStreak": 0,
-        "trustBuyStreak": 0,
-        "latestTotalNet": 104,
+        "trustBuyStreak": 1,
+        "latestTotalNet": 2663,
         "latestForeignNet": 0,
-        "latestTrustNet": 0,
-        "latestDealerNet": 0,
+        "latestTrustNet": 1,
+        "latestDealerNet": 256,
         "unit": "張",
         "source": "TWSE T86 (5 latest available days)"
       },
-      "stockTags": [],
-      "industryRoots": [],
+      "stockTags": [
+        "CPO/光通訊",
+        "網通"
+      ],
+      "industryRoots": [
+        "CPO/光通訊"
+      ],
       "industryRoles": [],
-      "matchedThemes": [],
-      "matchedThemeReasons": [],
-      "theme": null,
+      "matchedThemes": [
+        "CPO/光通訊"
+      ],
+      "matchedThemeReasons": [
+        "核心題材:CPO/光通訊"
+      ],
+      "theme": "CPO/光通訊",
       "marketState": "weak",
-      "asOfDataDate": "2026-12-15",
-      "reason": "20日強勢突破 / 主力爆量 / MACD多方 / 逆勢篩選",
+      "asOfDataDate": "2026-12-17",
+      "reason": "20日強勢突破 / 主力爆量 / MACD多方 / 主流:CPO/光通訊 / 自營商偏多 / 逆勢篩選",
       "tradeStyle": "資金流強勢版v3.9",
       "isAlternate": true
     },
     {
       "rank": 5,
-      "symbol": "8374",
-      "name": "羅昇",
-      "score": 38.585,
-      "baseScore": 39.335,
-      "instScore": 0,
-      "themeScore": 3,
-      "lastClose": 62.1,
-      "rsi14": 51.61,
-      "volRatio": 2.49,
-      "ma5": 62.24,
-      "ma10": 61.42,
-      "ma20": 57.68,
-      "atr14": 4.56,
-      "macdDif": -0.2074,
-      "macdDea": -1.2042,
-      "macdHist": 0.9969,
+      "symbol": "3596",
+      "name": "智易",
+      "score": 63.531,
+      "baseScore": 54.351,
+      "instScore": 3.8,
+      "themeScore": 4.2,
+      "lastClose": 153,
+      "rsi14": 63.63,
+      "volRatio": 1.95,
+      "ma5": 145,
+      "ma10": 141.75,
+      "ma20": 138.78,
+      "atr14": 5.64,
+      "macdDif": 1.2361,
+      "macdDea": -0.666,
+      "macdHist": 1.9022,
       "rs5": 0,
       "rs10": 0,
       "rsScore": 0,
       "falseBreakoutLike": false,
       "plan": {
-        "entryLow": 60.96,
-        "entryHigh": 63.01,
-        "stop": 55.72,
-        "tp1": 70.3,
-        "tp2": 74.86
+        "entryLow": 151.59,
+        "entryHigh": 154.13,
+        "stop": 145.1,
+        "tp1": 163.16,
+        "tp2": 168.8
       },
-      "tp1": 70.3,
-      "tp2": 74.86,
-      "stop": 55.72,
+      "tp1": 163.16,
+      "tp2": 168.8,
+      "stop": 145.1,
       "inst": {
         "windowDays": 5,
-        "asOfDate": "2026-12-15",
-        "latestDate": "20261215",
+        "asOfDate": "2026-12-17",
+        "latestDate": "20261216",
         "usedDates": [
+          "20261216",
           "20261215",
           "20261214",
           "20261211",
-          "20261210",
-          "20261209"
+          "20261210"
         ],
-        "sumTotal": 108,
+        "sumTotal": 571,
         "sumForeign": 0,
-        "sumTrust": 0,
-        "sumDealer": 8,
+        "sumTrust": 1132,
+        "sumDealer": 85,
         "buyStreak": 1,
         "foreignBuyStreak": 0,
-        "trustBuyStreak": 0,
-        "latestTotalNet": 2,
+        "trustBuyStreak": 1,
+        "latestTotalNet": 213,
         "latestForeignNet": 0,
-        "latestTrustNet": 0,
-        "latestDealerNet": -1,
+        "latestTrustNet": 818,
+        "latestDealerNet": 9,
         "unit": "張",
         "source": "TWSE T86 (5 latest available days)"
       },
       "stockTags": [
-        "機器人/自動化",
-        "工業電腦"
+        "CPO/光通訊",
+        "矽光子"
       ],
       "industryRoots": [
-        "機器人/自動化"
+        "CPO/光通訊"
       ],
       "industryRoles": [],
       "matchedThemes": [
-        "機器人/自動化"
+        "CPO/光通訊"
       ],
       "matchedThemeReasons": [
-        "核心題材:機器人/自動化"
+        "核心題材:CPO/光通訊"
       ],
-      "theme": "機器人/自動化",
+      "theme": "CPO/光通訊",
       "marketState": "weak",
-      "asOfDataDate": "2026-12-15",
-      "reason": "主力爆量 / MACD多方 / 主流:機器人/自動化 / 逆勢篩選",
+      "asOfDataDate": "2026-12-17",
+      "reason": "20日強勢突破 / 主力爆量 / MACD多方 / 短線加速 / 主流:CPO/光通訊 / 投信加碼 / 逆勢篩選",
       "tradeStyle": "資金流強勢版v3.9",
       "isAlternate": true
     },
     {
       "rank": 6,
-      "symbol": "2359",
-      "name": "所羅門",
-      "score": 34.784,
-      "baseScore": 44.784,
-      "instScore": 0,
+      "symbol": "3029",
+      "name": "零壹",
+      "score": 55.922,
+      "baseScore": 61.417,
+      "instScore": 5.3,
       "themeScore": 0,
-      "lastClose": 98.7,
-      "rsi14": 54.05,
-      "volRatio": 2.67,
-      "ma5": 97.7,
-      "ma10": 95.1,
-      "ma20": 86.42,
-      "atr14": 7.56,
-      "macdDif": -0.1369,
-      "macdDea": -3.0344,
-      "macdHist": 2.8976,
+      "lastClose": 159.5,
+      "rsi14": 67.66,
+      "volRatio": 1.83,
+      "ma5": 150.5,
+      "ma10": 150.25,
+      "ma20": 134.55,
+      "atr14": 10.23,
+      "macdDif": 8.6955,
+      "macdDea": 6.95,
+      "macdHist": 1.7455,
       "rs5": 0,
       "rs10": 0,
       "rsScore": 0,
       "falseBreakoutLike": false,
       "plan": {
-        "entryLow": 96.81,
-        "entryHigh": 100.21,
-        "stop": 88.11,
-        "tp1": 112.31,
-        "tp2": 119.88
+        "entryLow": 156.94,
+        "entryHigh": 161.55,
+        "stop": 145.18,
+        "tp1": 177.91,
+        "tp2": 188.14
       },
-      "tp1": 112.31,
-      "tp2": 119.88,
-      "stop": 88.11,
+      "tp1": 177.91,
+      "tp2": 188.14,
+      "stop": 145.18,
       "inst": {
         "windowDays": 5,
-        "asOfDate": "2026-12-15",
-        "latestDate": "20261215",
+        "asOfDate": "2026-12-17",
+        "latestDate": "20261216",
         "usedDates": [
+          "20261216",
           "20261215",
           "20261214",
           "20261211",
-          "20261210",
-          "20261209"
+          "20261210"
         ],
-        "sumTotal": 486,
+        "sumTotal": 1318,
         "sumForeign": 0,
-        "sumTrust": 0,
-        "sumDealer": 20,
-        "buyStreak": 1,
+        "sumTrust": 509,
+        "sumDealer": 153,
+        "buyStreak": 2,
         "foreignBuyStreak": 0,
-        "trustBuyStreak": 0,
-        "latestTotalNet": 663,
+        "trustBuyStreak": 2,
+        "latestTotalNet": 1142,
         "latestForeignNet": 0,
-        "latestTrustNet": 0,
-        "latestDealerNet": -1,
+        "latestTrustNet": 238,
+        "latestDealerNet": -57,
         "unit": "張",
         "source": "TWSE T86 (5 latest available days)"
       },
@@ -345,11 +354,11 @@
       "matchedThemeReasons": [],
       "theme": null,
       "marketState": "weak",
-      "asOfDataDate": "2026-12-15",
-      "reason": "主力爆量 / MACD多方 / 逆勢篩選",
+      "asOfDataDate": "2026-12-17",
+      "reason": "20日強勢突破 / 主力爆量 / MACD多方 / 短線加速 / 投信加碼 / 逆勢篩選",
       "tradeStyle": "資金流強勢版v3.9",
       "isAlternate": true
     }
   ],
-  "candidatesCount": 16
+  "candidatesCount": 57
 }

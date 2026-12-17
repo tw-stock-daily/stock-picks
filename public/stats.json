@@ -1,106 +1,52 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-16T21:34:24.360Z",
+  "generatedAt": "2026-12-17T06:18:37.612Z",
   "range": "2026-02-05 ~ 2026-12-17",
   "totalHistoryFiles": 300,
   "validPickDays": 235,
-  "totalSamples": 355,
+  "totalSamples": 352,
   "d1": {
-    "samples": 355,
-    "wins": 171,
-    "winRate": 0.48169014084507045
+    "samples": 352,
+    "wins": 168,
+    "winRate": 0.4772727272727273
   },
   "d3": {
-    "samples": 355,
-    "wins": 181,
-    "winRate": 0.5098591549295775
+    "samples": 352,
+    "wins": 179,
+    "winRate": 0.5085227272727273
   },
   "d5": {
     "samples": 352,
-    "wins": 148,
-    "winRate": 0.42045454545454547
+    "wins": 147,
+    "winRate": 0.41761363636363635
   },
   "tp1": {
     "label": "+3% within 5 trading days",
     "pct": 0.03,
-    "samples": 355,
-    "hits": 274,
-    "hitRate": 0.7718309859154929
+    "samples": 352,
+    "hits": 271,
+    "hitRate": 0.7698863636363636
   },
   "tp2": {
     "label": "+5% within 5 trading days",
     "pct": 0.05,
-    "samples": 355,
-    "hits": 219,
-    "hitRate": 0.6169014084507042
+    "samples": 352,
+    "hits": 217,
+    "hitRate": 0.6164772727272727
   },
   "dailyHit": {
     "tp1": {
       "days": 235,
-      "hitDays": 117,
-      "hitRate": 0.4978723404255319
+      "hitDays": 116,
+      "hitRate": 0.49361702127659574
     },
     "tp2": {
       "days": 235,
-      "hitDays": 107,
-      "hitRate": 0.4553191489361702
+      "hitDays": 106,
+      "hitRate": 0.451063829787234
     }
   },
   "details": [
-    {
-      "date": "2026-06-16",
-      "pickDate": "2026-06-16",
-      "symbol": "4958",
-      "name": "臻鼎-KY",
-      "entry": 624,
-      "d1Close": 639,
-      "d3Close": 622,
-      "d5Close": 587,
-      "d1Win": true,
-      "d3Win": false,
-      "d5Win": false,
-      "tp1Price": 642.72,
-      "tp2Price": 655.2,
-      "d5HighMax": 654,
-      "tp1Hit": true,
-      "tp2Hit": false
-    },
-    {
-      "date": "2026-06-16",
-      "pickDate": "2026-06-16",
-      "symbol": "3044",
-      "name": "健鼎",
-      "entry": 545,
-      "d1Close": 571,
-      "d3Close": 566,
-      "d5Close": 526,
-      "d1Win": true,
-      "d3Win": true,
-      "d5Win": false,
-      "tp1Price": 561.35,
-      "tp2Price": 572.25,
-      "d5HighMax": 598,
-      "tp1Hit": true,
-      "tp2Hit": true
-    },
-    {
-      "date": "2026-06-16",
-      "pickDate": "2026-06-16",
-      "symbol": "6153",
-      "name": "嘉聯益",
-      "entry": 23.2,
-      "d1Close": 24.399999618530273,
-      "d3Close": 23.950000762939453,
-      "d5Close": 23.25,
-      "d1Win": true,
-      "d3Win": true,
-      "d5Win": true,
-      "tp1Price": 23.9,
-      "tp2Price": 24.36,
-      "d5HighMax": 25.799999237060547,
-      "tp1Hit": true,
-      "tp2Hit": true
-    },
     {
       "date": "2026-06-17",
       "pickDate": "2026-06-17",
@@ -6391,10 +6337,10 @@
       "entry": 534,
       "d1Close": 518,
       "d3Close": 485.5,
-      "d5Close": null,
+      "d5Close": 495,
       "d1Win": false,
       "d3Win": false,
-      "d5Win": null,
+      "d5Win": false,
       "tp1Price": 550.02,
       "tp2Price": 560.7,
       "d5HighMax": 544,
@@ -6409,10 +6355,10 @@
       "entry": 45.6,
       "d1Close": 44.900001525878906,
       "d3Close": 40.150001525878906,
-      "d5Close": null,
+      "d5Close": 36.849998474121094,
       "d1Win": false,
       "d3Win": false,
-      "d5Win": null,
+      "d5Win": false,
       "tp1Price": 46.97,
       "tp2Price": 47.88,
       "d5HighMax": 45.20000076293945,
@@ -6427,10 +6373,10 @@
       "entry": 528,
       "d1Close": 537,
       "d3Close": 497.5,
-      "d5Close": null,
+      "d5Close": 496,
       "d1Win": true,
       "d3Win": false,
-      "d5Win": null,
+      "d5Win": false,
       "tp1Price": 543.84,
       "tp2Price": 554.4,
       "d5HighMax": 552,
