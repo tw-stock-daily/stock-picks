@@ -1,8 +1,8 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-19T05:32:25.262Z",
-  "range": "2026-02-05 ~ 2026-12-19",
-  "totalHistoryFiles": 302,
+  "generatedAt": "2026-12-19T17:29:11.465Z",
+  "range": "2026-02-05 ~ 2026-12-20",
+  "totalHistoryFiles": 303,
   "validPickDays": 235,
   "totalSamples": 346,
   "d1": {

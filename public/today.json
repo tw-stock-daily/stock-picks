@@ -1,102 +1,102 @@
 {
   "version": "v3.9.2",
   "tradeStyle": "資金流強勢版v3.9.2",
-  "generatedAt": "2026-12-19T13:32:06+08:00",
-  "asOfLocal": "2026-12-19T13:32:06+08:00",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T01:28:53+08:00",
+  "asOfLocal": "2026-12-20T01:28:53+08:00",
+  "date": "2026-12-20",
   "marketState": "weak",
   "hotThemes": [
     {
       "rank": 1,
       "theme": "AI伺服器",
-      "score": 29,
+      "score": 30.25,
       "news": [
+        {
+          "title": "哲哲萬份雞排珍奶快到手？台股年底拚5萬點！葉育碩算一算：除非你老爸變成兔子 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxOSm5rSzJFYUc3ZklXUksxOVF4Q29tVWVLZ2UzX0UwZW02RXVaWURwS0g2U3oxNGtzM2pNVVdnZDE4WVhwVzY5MUhOT1kySmRaLTk2di1zd1Z0bXZOYWQzVndRaU5kMDVNS0JMckhWX0lWRldJUFlvbGhDbDU1cG9QbVZ5YXJwZlVKclgyUlJKMDVZTk5Ed3ZNWDRLSmFsMDBlaTdPeHdNbHR6TGNLZ3NCZzVWSU9la3lwcTR3bDlHWXl1Mm9TczVDcFFSZkZjZlVxZkVYVnZBdFRycDJjY01lR0pIUzl6ZzNRZ0ZLTDRfX3daclRDdGZ1X3RZUkZRM0lnSUtyb2pJamNCMXd1SUV3TDRlNWRRaHNYTDVoa1lDbEIxZTItdDdqV2hRdm5lQ3FPSUNpMkhqdDZJZEdYQkFFS3JBYVAtRzBMRGJEUU54OVN4RXRGMWxoQ0tsM3hKRFZLcEpzbTRYUUgwSnV2Z05YSEh3R2NRUXZacGxXdmd1WWRURzFyc1Z1bEFHd0RPazJOSVhpLWJpWE1WYmIzbzhsaW13OFJYOEFEdHh6bHFXcW1xU0VScjIxQ0FQN0Q5dzhIWGpubWZ0WUVNbVV3eE5wb05NUHhaSHBER3J2dzA3MzVUZw?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 07:49:00 GMT",
+          "score": 1.6
+        },
         {
           "title": "AI伺服器紅通通！投信砸80.85億元連9天敲進「這檔」近3萬張 鴻海連3紅、緯穎累漲16.8% - Yahoo股市",
           "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPZVNNUGlpcDNNbkF2RFY2UGlzY2M2aVdNX0dFREVrbWpwOWZnakVTN1RtYUtxTm5NSUJOWEV6b2tEUy1haDUzSGdmM19GYW5uNWtwRlV4SmpOaXRDTVJmQUFOU0h0TlRjc3oxSUdaTlhYT1hvdUJKQ21UdEZWTWtRSV83UzduTmtnZ1lGcmpLUWxSeXVJM3F5RnI1Z08tbzFFYjlRTV9sRTdyWlEzUk11R3FUTnhSRTlLZ0JOUHVhS1pJT01qdC16Z0J4WUpiMFhIbTZGbnh6ZVU4ZUZJd1l6VTlDVXZzS1hHNS16Q2Rhcnh5MTh0SXRpQVFvQXZLR19vMnZwTEo5V0dKWUVxNlpyOTBpajJKeF90UG5VVXcwbEhjZFRzV1NmRlY1MzZtemY1dmM1a0dTdjIwZ3BLRlpwWVlGRm00RmFRLVNiYndoT1ljdDhfc0dSZE5HYw?oc=5",
           "pubDate": "Fri, 18 Dec 2026 11:00:00 GMT",
-          "score": 2.7
+          "score": 2.3
         },
         {
           "title": "AI伺服器成長降溫散熱股為何還能旺？法人揭2大關鍵點名4台廠吃香- 日報 - 工商時報",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBENjRaUG4tTFNCeUxVd2cyMFlMUlE5Ym4tQ1lua0RNb2JRT1F5cDZVNGVwRTlmMlBLbkIxRndZNzlld0pwOHdISTlTTlFvY3BsQUJ0dnlrTWhyRnNKSUtJ?oc=5",
           "pubDate": "Thu, 17 Dec 2026 19:00:00 GMT",
           "score": 2.3
-        },
-        {
-          "title": "台股2027快牛變慢牛！GPU和ASIC雙軌並行 哪家公司左右逢源？ - 中時新聞網",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iVHRZWkNYLUNzUXh5MXFiZmIxUTY3N09jbDUydjBEdEdEc0tTd1BhRGlXMlBnRHd4SzFMUUdfd3drQUQzUXVlRkdZWnFhZkcybmQ1VVhaSmwwck9jeWpsanUyTkZWRXo3bmYxdXVn?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 00:00:30 GMT",
-          "score": 1.6
         }
       ]
     },
     {
       "rank": 2,
-      "theme": "CPO/光通訊",
-      "score": 24.1,
-      "news": [
-        {
-          "title": "央行升息半碼打破連10凍！台股強彈1400點重回3萬8 股王連飆兩根漲停、記憶體揪光通訊閃紅燈｜Yahoo財經掃描 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdWZPcldqT1lsQ3ZsNU1tQm84Q2ZTai1QZEZ4M0dnVm53NEstVXJiOHRTQ21nanpyUGx3SGZkbVo4d05BRGpvdFQ1YzZScXlpdUF3MGNXZEhsVmRBQ1B6aF81VGZNQ19ELV91cjRNYUVYMlhtR0hnajJYVlRhN21Sck1kY0lXcVY2LUMyRWk0TjUyQ0xfak4zVy1uaVRWRUNTOXBzZU5wbXNRcU9jdGFjai01clhMRDBjMTVyc0tPc0w0TkhULUxpZWgwZ212c3RtVlY5Z21XelhLSldrYXlKeW1SSjZEbG1xRzdWZXY2cTB2ZlFRRTFtRnkxQzctdWw5WUlqNm5oVENFbTRHcG9kQWRPd1NyNWVIdUh4OHcyMzZCSzd0ai15YkpDUTh4QlFaVm14UWNlWmxvSVJ3YnJlcHVVQWhLM2lyeU5UNnllRGtXMWJZMWpxdzdPNVdBMlRBRWF6RW5IdEhuVmFTa1pfV0J0N0djc2VNbU5qcW5JNUttRm51OGNud3ZEbE1femVGdlVxYzBYOW1Hckp2RXJqcmhsTVZZZWhxOTVGZ2ZpM054SnZDeDNFeGR3S043Wi05dTZZT2xYT3VqcGllZ21BUnVOUVY2bXh2VldNZ2prb09zcEsyVnF3cXV3cW51WFBBdkl2Y0JEbTJGT0dVdjAxaGQwWkItWklEM3dWTEtPT3E4UVoxSEt2dU44b2U2TFM3UmI5MnJBcjV1M0JEdnJmYkE2aWVwS0xtNVpuQllEYjBCOW52RzVRamV4eUtYNXJhbVVvSUNtYmI3aU9oU0RhMmtGR082NFVtSm1hc2IzTUFQQQ?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 09:24:02 GMT",
-          "score": 1.15
-        },
-        {
-          "title": "〈熱門股〉低軌衛星與AI交換器雙引擎點火 啟碁本周狂飆近三成 - 鉅亨網",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2NDhhczJweTloYzdHUnZPU2Z3ejRvUURDaU5tYkpBNm5ITUVBT2lHV0toMlR6ckNFbVdaZzVIMVhZdlZXNDc2SHhraVdHNEk?oc=5",
-          "pubDate": "Sat, 19 Dec 2026 00:30:04 GMT",
-          "score": 1.6
-        },
-        {
-          "title": "台股漲多震盪整理 法人看好 AI 伺服器、ASIC 及 CPO - 經濟日報",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tRGpmd3NwM21sMzN4RDdpeE1QMFYzV1l5NHUxdW5CYjZXUXV2ak0wNUJBX1hLVU9kMWp1UUcxX21SRnJpNzJ2Q0dXTkl2YnJoMUpZaGcyaGJyZ9IBX0FVX3lxTFBqandZb0habGVvclRYalZFUXJuWUMxeE1XZU9BaTZEaGM2SlluV1pOZWtoemJNaC03Z1hPYXd1dFNOQ3FmWnBtYzcyN3R2UHVPVFh0WXpCb0VIYVNOVW13?oc=5",
-          "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "score": 0.55
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "theme": "半導體",
-      "score": 21.35,
+      "score": 21.1,
       "news": [
         {
-          "title": "央行升息半碼打破連10凍！台股強彈1400點重回3萬8 股王連飆兩根漲停、記憶體揪光通訊閃紅燈｜Yahoo財經掃描 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdWZPcldqT1lsQ3ZsNU1tQm84Q2ZTai1QZEZ4M0dnVm53NEstVXJiOHRTQ21nanpyUGx3SGZkbVo4d05BRGpvdFQ1YzZScXlpdUF3MGNXZEhsVmRBQ1B6aF81VGZNQ19ELV91cjRNYUVYMlhtR0hnajJYVlRhN21Sck1kY0lXcVY2LUMyRWk0TjUyQ0xfak4zVy1uaVRWRUNTOXBzZU5wbXNRcU9jdGFjai01clhMRDBjMTVyc0tPc0w0TkhULUxpZWgwZ212c3RtVlY5Z21XelhLSldrYXlKeW1SSjZEbG1xRzdWZXY2cTB2ZlFRRTFtRnkxQzctdWw5WUlqNm5oVENFbTRHcG9kQWRPd1NyNWVIdUh4OHcyMzZCSzd0ai15YkpDUTh4QlFaVm14UWNlWmxvSVJ3YnJlcHVVQWhLM2lyeU5UNnllRGtXMWJZMWpxdzdPNVdBMlRBRWF6RW5IdEhuVmFTa1pfV0J0N0djc2VNbU5qcW5JNUttRm51OGNud3ZEbE1femVGdlVxYzBYOW1Hckp2RXJqcmhsTVZZZWhxOTVGZ2ZpM054SnZDeDNFeGR3S043Wi05dTZZT2xYT3VqcGllZ21BUnVOUVY2bXh2VldNZ2prb09zcEsyVnF3cXV3cW51WFBBdkl2Y0JEbTJGT0dVdjAxaGQwWkItWklEM3dWTEtPT3E4UVoxSEt2dU44b2U2TFM3UmI5MnJBcjV1M0JEdnJmYkE2aWVwS0xtNVpuQllEYjBCOW52RzVRamV4eUtYNXJhbVVvSUNtYmI3aU9oU0RhMmtGR082NFVtSm1hc2IzTUFQQQ?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 09:24:02 GMT",
-          "score": 1.15
-        },
-        {
-          "title": "台股一度飆漲1100點 記憶體.PCB翻黑拖累\"39K曇花一現\" - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOTjVhQkJvMjh5MWlUZE0wUmNGX2QtWDhjYXI0a1FuRjFiU3VkNHRGdWtvM1JkOG02WWt6ZzhIeVowdTBRQl9meW1ldlFwaXRXSnh6RnZONWRYUm1mZHNwNWFJUHk0Y0tKRTR6T3NtMDFXV0VEV0pJY3Z5bkhJelZJUG5SdGx5VnJWeG9QdjZIZVZiaEVEWWFxUWNfZlBkWV9MRGlYeUdJaWpVRlNqaVVXTDdaNGR6eW9wRXZPOVFCVklBSUNwNVNXRE9CSWJCSkxNTXZxN0NvU0FxQ3VhcHpKRWdOVkJVX0xzTUxFbG1RTE5vRTNOUEtiOGdYcHFlSU1HVFJXUGxoSXk3dTd5el9BX0VTTGtuT0d0ZnZFMkEtYzU4UQ?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 08:43:03 GMT",
-          "score": 1.35
+          "title": "台股3萬9為何守不住？陳重銘揭背後原因「記憶體最慘」 下周反彈看1關鍵 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOajZoSlowYlB1RGVqZmRDWHhLVFdBUWdEeG1sN0M5RlZrSFJyaUtpeXVkVGVIUmY1NXFHZnl3WkYtQ0ZpbWJ0cC1TaFQ5OW5laFplc2dneUZaS1pmLW9ybkpEVl9fb2hZbVQzSlRxSVJEelhzUkdWUENla09DVGRrTVY2dmc4NVM1YlczaEQ2ZXoyRWNXZ2x4RkFzYTl4N2VXVUUzTzM5MVVqdlVMSzlHckw0bkJEMnVTYWVOUVhVeFlCWkZ4VFBlNlhXcVlSRVE5VERqOFE5bzl5MWxOUUFhTFB1X0NISGR2d1lTQ3JnLTFEMDNGZFVub3BZQS1idkU1UkQyTG1Id0pYcXZQWmJCejl2YkhCWjJEMkFjUEQ3aHpJeU9rdmJqN2Mxbm5MQUpMa29qeTZsNjRIcUgxY0xrS2htQjl0cEVYVm1scUNQcThQcVBxSkNNMXg3ajdFVldZSkZEejRyUW43WXNQeDhER3JBczd5bGlkTkRKU3lGRUxyX2hzTTNWMHdyY2tNR3Z2MFA2aXNnMDlxT0daVGk4eXE4aWFRTTVJclZBcnlwRzBRZWc?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 09:10:00 GMT",
+          "score": 1.6
         },
         {
           "title": "外資回頭大買207億「台股卻漲不動」網狂問：散戶又賣飛？ - Yahoo股市",
           "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNUm1IMjZLLWVWdktwb1NOd09NMzA0Z0o3ZTdFTkQ3TE5PdUtvRTczYzhxOS11ZURVY3BWa0hBM2tiem51NkJ1S1VlWXE3MnkxbXVabGxFQUpwR0g2b1RDV2pwb0dBa1dvQ3BWdVlZZkZ3N1hDS0lXRG1fT3FhY3Q1LXVIVDhiWllqM01sQThLVU0wOW03cDFrZXkzYzJZeU8xeHEtM3JhUnFndDVqdks4ODBMSDZvM1JSdFFGSDBsQnljTzMtX3owaFNtSEF3ZFlPb3lWRkZMTGdDREtBX2N1bDJIc3g2MWctN1lHdnROUmZreV8zQjFCQ0Z2YnBCeFVveWNOSkgzbnNiT3NZR2tERlRnQkVLNnZtbDBqR1ZiOUFxcGhiRkNvaU5DQjlfTHFfVEJ1TE9MV1E1dWszekVmRU93UjV0a1l2WkxueTEtekZfdlFtY2h2MWVTMWlWeG8?oc=5",
           "pubDate": "Fri, 18 Dec 2026 07:47:15 GMT",
-          "score": 1.35
+          "score": 1.15
+        },
+        {
+          "title": "台股ETF爭霸2／買到績效墊底的也大贏大盤 6檔半導體ETF今年全賺逾5成 - 鏡週刊Mirror Media",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9iOWRhejBTXzRwVGhUQ1FleFpsOVZXbUFJOG1yU2VxamFyVVU1aWE2R1AxRWtISkFmYnNCSTFjWGNrTEtTbll2U1hZQnhERHhPek0xYTJtRE1aZzRWTTlRaVo5aDNLdw?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 23:30:00 GMT",
+          "score": 1.15
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "theme": "CPO/光通訊",
+      "score": 19.7,
+      "news": [
+        {
+          "title": "台股漲多震盪整理 法人看好 AI 伺服器、ASIC 及 CPO - 經濟日報",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tRGpmd3NwM21sMzN4RDdpeE1QMFYzV1l5NHUxdW5CYjZXUXV2ak0wNUJBX1hLVU9kMWp1UUcxX21SRnJpNzJ2Q0dXTkl2YnJoMUpZaGcyaGJyZ9IBX0FVX3lxTFBqandZb0habGVvclRYalZFUXJuWUMxeE1XZU9BaTZEaGM2SlluV1pOZWtoemJNaC03Z1hPYXd1dFNOQ3FmWnBtYzcyN3R2UHVPVFh0WXpCb0VIYVNOVW13?oc=5",
+          "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "score": 0.55
+        },
+        {
+          "title": "矽光子概念股名單與龍頭：台積電、聯亞等 16 家台廠分 5 層看量產與送樣進度 - 口袋證券",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoa1VESmFSaHpqQmVqU0RVdlgzVGR6TlJlVWNFSkpkeEZEQUJjTk40UHVtdFdlWWFDYkFjeFJ2ZWp6ZTktaTVQWFRCenV2VHJYZkFIel9R?oc=5",
+          "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+          "score": 1
+        },
+        {
+          "title": "矽光子CPO是什麼？蘋果帶動題材再起？2026矽光子概念股與光通訊產業鏈一次看｜豐雲學堂2026 年 12 月 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxPazRmTnJLTXBiWHBENHFhbjRsOHg3N2dsV1RwOWdoaFdzQ0JJcVN3NFdfSzRBaVcwZjFacl9veDJNcVM0WnhCZnhMTF85UTdvREJqaG5xakk4ekFnUWlCNTFWR0VxZVEtT2NVQmhnZWdtY1c3el9SMEJsMUd2WlZlQ2EzY0R1b3hpOTZaQ21qZHU1S3piVFdNTE4weWg1SF9VVWhJcVl2TWlTRkhZWHBLNUd2alhmMFpYNm4wR01aVjQzQ2FLeGZmckp2bEtPbnE4bmRmLVFkM3FTX3cyZ3hQS2FpZGJ1RmVlSDFvdnBaT3dUUzh5RWFFdU5WR0kyV1lYLU44Vk5jaVdrSTZwWjctWVlBWE9uT0hkM0YzR2RNckstakdPbDZkYXZ6NkF6M0g0TnRPRzlrLXo1OGg5b1Blbk5rWWswUDRqWEc0Q3FCeGlkX2VvVkpHM3lPUHZyNERmV2UyQXcwT3NtRVpqdGozbXpzQjZSS1RvaGhXc01aRHVJdHVNTkJVMXhzVjhWNWF3VWlYZTBiWVNCSm9TcWg5aElzaDd5dXFyZEFQeGM0YWg4VVVKSk1mUjdzME5rNS1mbk1xTlFueXZicXdsZWtIanR2QTg2N0RzZjlNdDVieUVxbjlSM3FyZXdUNzI2enRW?oc=5",
+          "pubDate": "Wed, 09 Dec 2026 01:17:10 GMT",
+          "score": 1.65
         }
       ]
     },
     {
       "rank": 4,
       "theme": "機器人/自動化",
-      "score": 10.65,
+      "score": 8.8,
       "news": [
         {
           "title": "3萬9曇花一現台股爆兆元量守住紅盤！營建股、機器人軍團輪番亮燈萬元紅包拚農曆年前報到｜Yahoo財經掃描 - Yahoo股市",
           "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxOM1N5eFFEOHdQZUc4WnBXRnVCc21hRm9ZUjRXQ0w0VUVrY2dvcE9sZ2NkUzlSX0FQLXJZQjdaOWJyUzc2WjhSQWpxSjc1dm93UjY3OUJMTGRreklzU1lBRGRMSDUtbUFjSmI0LS1tU0xfMl93WlFQTldKTTBxbFdEYkg3NnFFc0h3SmNXQlhDSWdYa3U3Yzd3Nnp4aVI2QUx4R3BpLWNlWGV6STMwdzdodnJiNWwzTENzTlhjb2ZYWHFETDlTdWFlZExCQWVNalBZbjMyekx6TzNUeThvNnM0TVhETk9fQkthT1VIYXBRcV9DZ2RJRl9xSzBjYS10MG9adDN1SjNwT1VuY253TFZjQmdLbVBqdzVjNENodkVvcjZlcHIzWFBkNXVHLUFtVUZZd2YtQklRcFpLSGdBRUhOdmlsZU5nQV9SS3g0aEphQy1jUndYMmdVQlhfT0Utc0xyMWxOazB4RFV3RHJoU200V3NJdXA4eDk5OHVfUVd2aUlfSExvMU8yUXVURnRzVklDY0hHc3NIUFN1NU9DdmVaMFduZkRkUmU4VkNUUjAyTVlsR0FVUVVUR09wbndIcWxBR2RTSk5reDQ1clM4YlVibjdIYktDM2dscFo3cW1GZVdibndPelViT3d6Q1hrTWtaMllucHFXMVhLTXBNZU1KZ0RqWEJxa0hIU3YteUVCZS1FNXVJZDVkc2JvUi1oV284VENNRFBHXzVlWHkzMzAyMXZtWV85VHBsUFhoQXE5QTJmR29oZGVjRVRUQkJzclhPb2hHSUUwRy1LVVFMTmpIM1NvZHNESTdmbHdaTndxbGxxallaRVA4bFVpOHRrZ1BURUE?oc=5",
           "pubDate": "Fri, 18 Dec 2026 09:27:45 GMT",
-          "score": 1.35
+          "score": 1.15
         },
         {
-          "title": "2026台灣機器人概念股有哪些？高盛上修出貨、馬斯克背書Optimus？人形機器人量產在即，供應鏈、產業發展一次看｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
-          "link": "https://news.google.com/rss/articles/CBMisAVBVV95cUxQZ2FPTEhJSERWdzduR3lSeXdCYmxnaWJxQU94MVU1bU5hOHZPRmxkRkZUbUdOcklMRG9XcXVucC1KMWdRNnBIdzgyQk8ta25vNWhqU0FTN1d4MGZKVG1iTm5SckRvRHpjSnkwdGJ5R2lKVmNOQzVMTmlQeGk1b0RlX0VSTUlCMmpfR1I1dGd3VnBGdkJLV2V0dTRJMUVSMUpXMENEX0t0UGhLczZVUXBPc3JRNy11YVdoM3l6RS1zRXhVanhhUXhPVElpMS1kQnhmVUoxOHVTc1J0LTNIOVZTd0phY0ptamNxOW5VTVJsS2otN2R5ZXAxdGZVc0xOSUhNaDJ3cDFhU3kwN2c3UWJsNXFBbFVzdEJzbUFiOHY3ZWhBUnhmYmpNUTJmOS1paXRwVFZla1NDZGhWb2stcnlnb1hkMjd0dkRab3kybnpUYk1Scmx6UVBzNlhEbEVROHpBN3lvZVdXOWxsdjcwM0pwNkxHcktoOUx2Szd2ZjctYldZcU45bnRBcU1pTGMwWHFleTNJbU12c0tEN25HVHNaemZaTXMtRXhUa0o5TzRKQjEyWGVxY2piVVdNTUhlSXJ4elZId29FdzJKUl9aNVFGVkdjRWl6eUtfekdyOWRIUGZMQ1ZfN1VDT0lqYUowVWdmNHpJSjFKRFZ3VE9vOTduLXE5UXQwQnlYWXp0Z1k4QmtYVWVPcEFFU1U1SDFCeUdONmtYR0RyRGZtZm5YSTVDZnJsRnQ2VktwdmVEQlZoZU9oWkEtMzZod0tWSWJTR0szcldnTklObGhGZXRUMm5xMUYwSlNhU3AwVXUxSktpdFltVG5oN3VvR3c3aE42Z2xkS01sQXFncDA4LTh6M1JjeUMzVktBZEpoVGpiVFRMcGxiSnI2WDB0Q2lVbWdrZ2Rn?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 06:31:02 GMT",
-          "score": 2.7
+          "title": "2026台灣機器人概念股有哪些？高盛估出貨上看20萬台？人形機器人量產在即，供應鏈、產業發展一次看｜股市話題 - 永豐金證券",
+          "link": "https://news.google.com/rss/articles/CBMijwVBVV95cUxPV1JVMkV3LUJXSC0xMkRJajhab0d2cE1WcEs2RV84SFIwUVQ5VHBoM0dNLUN3U3VBQ19WN1AxN05salBoRkJtQWtoVU1EeWFzVjZtRUlQMlJzaWhHcFVMRW9zQWxBSXBTS3VWemNPNGRZcDExOVZraW1Mb1BNMDd4Qm16TWhSX1JoVVFieFRoVDZpUVphMjl1QXg3eG5sa0d6VDhfSW9kTzhuWFFpa0RaMjA4b2tYUWFYZnZ4UHAxc2YwazJMQXIyaHBHU0JjQlpXbkRwM2ZNLUEzWlgyRk1yMW1NZzVxVTJkY3FVd2V4N1pjeTU3SXpzcXl4VEpKeUZzZmdoZmdNS3VvZkFySzlVWU12aFUtWmEyMGotZmQzNXppaFVpWS1YYlVjbmpYMEMyMkliUllFcG9Qb3JPaTQ5dGNMZk5LeXZqc1ozVXpxdkljTDd3UkY0cnBDR1BUTnJ1UVdONWVGUHdzVVBvLXBzLW5MSDUwcEVneVRraTVIaHQtaVYyQXJtX3ZWQTAzaG03TlREak5GQzNtZ3JzQ2NOa0ZtWTloSDFpbTBMbUZDVEhqaU81a1Vtanc0VVIwLXdTUzQ3RldCVFhxQUJrNFNBQjlyN3JYeEdNbFRucVE1NGF2TXV4bFZ1bDI5ZV82bDhzREV5WGZKcm5hbW9OUFZOMzBSMEsxd2ZGNXNBNmY1NGFzMUtzc0trQm5SRDFZSWVzc3NRR19FcmNkakxDNDNLd0p4cWg5OVlJbmoxMnNkeWxfNG9EWE9DVk9ydUdrR083N0RaN29OMmo1UV9qUVF5U0xnTk91eklEOVJfQkNHaXkyRDdoYVA2RVdOU2F6RlA3ZW5BRVg1eHVnbFNOU0JJ?oc=5",
+          "pubDate": "Tue, 15 Dec 2026 01:14:26 GMT",
+          "score": 1.6
         },
         {
           "title": "達明攜手廣達進駐德國車電廠 AI機器人升級車載生產線 - 鉅亨網",
@@ -109,24 +109,24 @@
     {
       "rank": 5,
       "theme": "PCB/載板",
-      "score": 9,
+      "score": 8.2,
       "news": [
         {
-          "title": "台股一度飆漲1100點 記憶體.PCB翻黑拖累\"39K曇花一現\" - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOTjVhQkJvMjh5MWlUZE0wUmNGX2QtWDhjYXI0a1FuRjFiU3VkNHRGdWtvM1JkOG02WWt6ZzhIeVowdTBRQl9meW1ldlFwaXRXSnh6RnZONWRYUm1mZHNwNWFJUHk0Y0tKRTR6T3NtMDFXV0VEV0pJY3Z5bkhJelZJUG5SdGx5VnJWeG9QdjZIZVZiaEVEWWFxUWNfZlBkWV9MRGlYeUdJaWpVRlNqaVVXTDdaNGR6eW9wRXZPOVFCVklBSUNwNVNXRE9CSWJCSkxNTXZxN0NvU0FxQ3VhcHpKRWdOVkJVX0xzTUxFbG1RTE5vRTNOUEtiOGdYcHFlSU1HVFJXUGxoSXk3dTd5el9BX0VTTGtuT0d0ZnZFMkEtYzU4UQ?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 08:43:03 GMT",
-          "score": 1.35
-        },
-        {
-          "title": "PCB七雄誰最有潛力？官股最推「這3檔」 - 鏡週刊Mirror Media",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41eFFpN1hidFdNdkY4TVlxR204MXptcURrU2dOOGVaQ2FnTTJ5TGF4MmUzOUYydnVYVldmanBzS1NBVmlwVmtxUDBfb0h1LTJLWnh3cnh2VEJYazc0?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 18:00:00 GMT",
+          "title": "PCB續旺　11月營收後點將11強 - 三立新聞",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1BU1ByWGZqaXh3QmpoSnJFOUt5VjFsT29YM1NqemJEMG96WFE4SzFiMlhQZUxkU1FKckU4ckhyT3o2WmlNNEM1ONIBTEFVX3lxTE54TmpLUi1mbjlxdHRJdjZZblNqbVlBS29rMDQzUVY5ckVReFhvakVMa0N6aF80dWVFLVNsOWRRVVFMOE13TXB6UDk2OUI?oc=5",
+          "pubDate": "Sat, 19 Dec 2026 16:00:00 GMT",
           "score": 1.6
         },
         {
           "title": "台股漲多震盪整理 法人看好 AI 伺服器、ASIC 及 CPO - 經濟日報",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tRGpmd3NwM21sMzN4RDdpeE1QMFYzV1l5NHUxdW5CYjZXUXV2ak0wNUJBX1hLVU9kMWp1UUcxX21SRnJpNzJ2Q0dXTkl2YnJoMUpZaGcyaGJyZ9IBX0FVX3lxTFBqandZb0habGVvclRYalZFUXJuWUMxeE1XZU9BaTZEaGM2SlluV1pOZWtoemJNaC03Z1hPYXd1dFNOQ3FmWnBtYzcyN3R2UHVPVFh0WXpCb0VIYVNOVW13?oc=5",
           "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "score": 0.55
+        },
+        {
+          "title": "台股衝史高「市值全球第4大」！法人看旺伺服器、載板、電源、散熱 還有這些族群值得留意 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNQ3paalo3alZEYVQzaDVUVGlpTElNWmk3X29hbGl3TTBLVUtmRldfV3RjaGE3NGRoM25qNXVMOUVmTWFnbFhEclhKcC0wT25VNlhDM0lQUjRuaDN4Z3lmRHVlUE4xLUNINV9NZm1kZ3hHZndKcGRFOHlKNVdnWUZPU2lidHlycDZQd1ZXc0ZKdHZta0NYZWh2R05IS0l4YXN4WVpUYmsxYVEzWlhmU0VMOXJnVGlGeWtMd1ZlR1dDSEZKaF9BX3RmRGRjUXlDalFtcGd0eDVDZ2hLUXVuMFB4aWxUREE1WFctY1hMQ0JHYl90azB3UmlhRG5MRExrZVRFNzBVMzJzSnVLMUlvQ05TWnpEc1JEVmxqWUR3bVBNUGVPYk41bm1WOHl0MG5WdkRENnh3aWRKVEF1SUV2OWJEa2lYMmEzQ3hZaDlCWk5mcmNidFY0U21Ma0lWVUdqUHg1SEl5QTBsWFh4dw?oc=5",
+          "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT",
           "score": 0.55
         }
       ]
