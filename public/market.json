@@ -1,36 +1,33 @@
 {
-  "generatedAt": "2026-12-22T03:14:40.070Z",
-  "asOfLocal": "2026-12-22 11:14:40",
-  "signalDate": "2026-12-22",
-  "stale": false,
-  "signal": "ok",
-  "label": "🟩 偏多(溫和)",
-  "sources": {
-    "usMarket": {
+  "version": "market-v3.9.1",
+  "generatedAt": "2026-12-22T14:53:53+08:00",
+  "signal": {
+    "state": "good",
+    "label": "🟢 偏多",
+    "text": "美股與台指期訊號偏多，短線有利強勢股表現。"
+  },
+  "us": {
+    "sp500": {
       "symbol": "^GSPC",
-      "last": 7349.16015625,
-      "prev": 7301.330078125,
-      "change": 47.830078125,
-      "changePct": 0.655087191144807,
-      "lastDate": "2026-12-21",
-      "lastTs": "2026-12-21T22:30:00+08:00",
-      "ok": true,
-      "error": null
+      "name": "S&P 500",
+      "price": 7349.16,
+      "previousClose": 6984.58,
+      "change": 364.58,
+      "changePct": 0.0522,
+      "source": "Yahoo Finance chart"
     },
-    "nightProxy": {
-      "symbol": "^N225",
-      "direction": "up",
-      "last": 61489.3203125,
-      "prev": 61438.76171875,
-      "change": 50.55859375,
-      "changePct": 0.08229103636795862,
-      "lastDate": "2026-12-22",
-      "lastTs": "2026-12-22T08:00:00+08:00",
-      "note": null,
-      "ok": true,
-      "error": null
+    "nasdaq": {
+      "symbol": "^IXIC",
+      "name": "NASDAQ Composite",
+      "price": 25017.28,
+      "previousClose": 23308.75,
+      "change": 1708.53,
+      "changePct": 0.0733,
+      "source": "Yahoo Finance chart"
     }
   },
-  "message": "美股與夜盤同向小漲，偏多但力道溫和：可分批布局，避免追價。",
-  "note": "夜盤目前先用 ^N225 作為穩定 proxy；後續可替換為台指期夜盤更精準資料源（不影響個股推薦）。"
+  "taiwan": {
+    "nightFuture": null
+  },
+  "note": "美股以 S&P 500 為主，台期夜盤以 Yahoo 台指期近一 WTX& 為參考。"
 }
