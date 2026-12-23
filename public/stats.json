@@ -1,14 +1,14 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-22T19:50:54.332Z",
+  "generatedAt": "2026-12-23T06:22:24.018Z",
   "range": "2026-02-05 ~ 2026-12-23",
   "totalHistoryFiles": 306,
-  "validPickDays": 237,
-  "totalSamples": 343,
+  "validPickDays": 236,
+  "totalSamples": 340,
   "d1": {
-    "samples": 337,
-    "wins": 158,
-    "winRate": 0.4688427299703264
+    "samples": 340,
+    "wins": 160,
+    "winRate": 0.47058823529411764
   },
   "d3": {
     "samples": 337,
@@ -23,27 +23,27 @@
   "tp1": {
     "label": "+3% within 5 trading days",
     "pct": 0.03,
-    "samples": 337,
-    "hits": 260,
-    "hitRate": 0.771513353115727
+    "samples": 340,
+    "hits": 262,
+    "hitRate": 0.7705882352941177
   },
   "tp2": {
     "label": "+5% within 5 trading days",
     "pct": 0.05,
-    "samples": 337,
-    "hits": 206,
-    "hitRate": 0.6112759643916914
+    "samples": 340,
+    "hits": 208,
+    "hitRate": 0.611764705882353
   },
   "dailyHit": {
     "tp1": {
-      "days": 237,
-      "hitDays": 111,
-      "hitRate": 0.46835443037974683
+      "days": 236,
+      "hitDays": 112,
+      "hitRate": 0.4745762711864407
     },
     "tp2": {
-      "days": 237,
-      "hitDays": 101,
-      "hitRate": 0.42616033755274263
+      "days": 236,
+      "hitDays": 102,
+      "hitRate": 0.4322033898305085
     }
   },
   "details": [
@@ -6119,17 +6119,17 @@
       "symbol": "3596",
       "name": "智易",
       "entry": 172.5,
-      "d1Close": null,
+      "d1Close": 189.5,
       "d3Close": null,
       "d5Close": null,
-      "d1Win": null,
+      "d1Win": true,
       "d3Win": null,
       "d5Win": null,
       "tp1Price": 177.68,
       "tp2Price": 181.13,
-      "d5HighMax": null,
-      "tp1Hit": false,
-      "tp2Hit": false
+      "d5HighMax": 208,
+      "tp1Hit": true,
+      "tp2Hit": true
     },
     {
       "date": "2026-12-21",
@@ -6137,15 +6137,15 @@
       "symbol": "4961",
       "name": "天鈺",
       "entry": 198,
-      "d1Close": null,
+      "d1Close": 196,
       "d3Close": null,
       "d5Close": null,
-      "d1Win": null,
+      "d1Win": false,
       "d3Win": null,
       "d5Win": null,
       "tp1Price": 203.94,
       "tp2Price": 207.9,
-      "d5HighMax": null,
+      "d5HighMax": 200,
       "tp1Hit": false,
       "tp2Hit": false
     },
@@ -6155,71 +6155,17 @@
       "symbol": "5269",
       "name": "祥碩",
       "entry": 1290,
-      "d1Close": null,
+      "d1Close": 1375,
       "d3Close": null,
       "d5Close": null,
-      "d1Win": null,
+      "d1Win": true,
       "d3Win": null,
       "d5Win": null,
       "tp1Price": 1328.7,
       "tp2Price": 1354.5,
-      "d5HighMax": null,
-      "tp1Hit": false,
-      "tp2Hit": false
-    },
-    {
-      "date": "2026-12-23",
-      "pickDate": "2026-12-21",
-      "symbol": "3596",
-      "name": "智易",
-      "entry": 172.5,
-      "d1Close": null,
-      "d3Close": null,
-      "d5Close": null,
-      "d1Win": null,
-      "d3Win": null,
-      "d5Win": null,
-      "tp1Price": 177.68,
-      "tp2Price": 181.13,
-      "d5HighMax": null,
-      "tp1Hit": false,
-      "tp2Hit": false
-    },
-    {
-      "date": "2026-12-23",
-      "pickDate": "2026-12-21",
-      "symbol": "4961",
-      "name": "天鈺",
-      "entry": 198,
-      "d1Close": null,
-      "d3Close": null,
-      "d5Close": null,
-      "d1Win": null,
-      "d3Win": null,
-      "d5Win": null,
-      "tp1Price": 203.94,
-      "tp2Price": 207.9,
-      "d5HighMax": null,
-      "tp1Hit": false,
-      "tp2Hit": false
-    },
-    {
-      "date": "2026-12-23",
-      "pickDate": "2026-12-21",
-      "symbol": "5269",
-      "name": "祥碩",
-      "entry": 1290,
-      "d1Close": null,
-      "d3Close": null,
-      "d5Close": null,
-      "d1Win": null,
-      "d3Win": null,
-      "d5Win": null,
-      "tp1Price": 1328.7,
-      "tp2Price": 1354.5,
-      "d5HighMax": null,
-      "tp1Hit": false,
-      "tp2Hit": false
+      "d5HighMax": 1415,
+      "tp1Hit": true,
+      "tp2Hit": true
     }
   ]
 }
