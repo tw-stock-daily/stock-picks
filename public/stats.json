@@ -1,10 +1,10 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-23T06:22:24.018Z",
-  "range": "2026-02-05 ~ 2026-12-23",
-  "totalHistoryFiles": 306,
-  "validPickDays": 236,
-  "totalSamples": 340,
+  "generatedAt": "2026-12-23T19:29:47.792Z",
+  "range": "2026-02-05 ~ 2026-12-24",
+  "totalHistoryFiles": 307,
+  "validPickDays": 237,
+  "totalSamples": 343,
   "d1": {
     "samples": 340,
     "wins": 160,
@@ -36,14 +36,14 @@
   },
   "dailyHit": {
     "tp1": {
-      "days": 236,
+      "days": 237,
       "hitDays": 112,
-      "hitRate": 0.4745762711864407
+      "hitRate": 0.47257383966244726
     },
     "tp2": {
-      "days": 236,
+      "days": 237,
       "hitDays": 102,
-      "hitRate": 0.4322033898305085
+      "hitRate": 0.43037974683544306
     }
   },
   "details": [
@@ -6127,7 +6127,7 @@
       "d5Win": null,
       "tp1Price": 177.68,
       "tp2Price": 181.13,
-      "d5HighMax": 208,
+      "d5HighMax": 189.5,
       "tp1Hit": true,
       "tp2Hit": true
     },
@@ -6163,9 +6163,63 @@
       "d5Win": null,
       "tp1Price": 1328.7,
       "tp2Price": 1354.5,
-      "d5HighMax": 1415,
+      "d5HighMax": 1400,
       "tp1Hit": true,
       "tp2Hit": true
+    },
+    {
+      "date": "2026-12-24",
+      "pickDate": "2026-12-22",
+      "symbol": "6183",
+      "name": "關貿",
+      "entry": 127,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 130.81,
+      "tp2Price": 133.35,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-24",
+      "pickDate": "2026-12-22",
+      "symbol": "2548",
+      "name": "華固",
+      "entry": 110.5,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 113.81,
+      "tp2Price": 116.03,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2026-12-24",
+      "pickDate": "2026-12-22",
+      "symbol": "1319",
+      "name": "東陽",
+      "entry": 77.6,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 79.93,
+      "tp2Price": 81.48,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
     }
   ]
 }
