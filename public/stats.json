@@ -1,106 +1,52 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2026-12-23T19:29:47.792Z",
+  "generatedAt": "2026-12-24T06:31:43.852Z",
   "range": "2026-02-05 ~ 2026-12-24",
   "totalHistoryFiles": 307,
-  "validPickDays": 237,
-  "totalSamples": 343,
+  "validPickDays": 236,
+  "totalSamples": 337,
   "d1": {
-    "samples": 340,
-    "wins": 160,
-    "winRate": 0.47058823529411764
+    "samples": 337,
+    "wins": 159,
+    "winRate": 0.47181008902077154
   },
   "d3": {
     "samples": 337,
-    "wins": 171,
-    "winRate": 0.5074183976261127
+    "wins": 173,
+    "winRate": 0.5133531157270029
   },
   "d5": {
-    "samples": 337,
+    "samples": 334,
     "wins": 141,
-    "winRate": 0.41839762611275966
+    "winRate": 0.4221556886227545
   },
   "tp1": {
     "label": "+3% within 5 trading days",
     "pct": 0.03,
-    "samples": 340,
-    "hits": 262,
-    "hitRate": 0.7705882352941177
+    "samples": 337,
+    "hits": 260,
+    "hitRate": 0.771513353115727
   },
   "tp2": {
     "label": "+5% within 5 trading days",
     "pct": 0.05,
-    "samples": 340,
-    "hits": 208,
-    "hitRate": 0.611764705882353
+    "samples": 337,
+    "hits": 206,
+    "hitRate": 0.6112759643916914
   },
   "dailyHit": {
     "tp1": {
-      "days": 237,
-      "hitDays": 112,
-      "hitRate": 0.47257383966244726
+      "days": 236,
+      "hitDays": 111,
+      "hitRate": 0.4703389830508475
     },
     "tp2": {
-      "days": 237,
-      "hitDays": 102,
-      "hitRate": 0.43037974683544306
+      "days": 236,
+      "hitDays": 101,
+      "hitRate": 0.4279661016949153
     }
   },
   "details": [
-    {
-      "date": "2026-06-23",
-      "pickDate": "2026-06-23",
-      "symbol": "2303",
-      "name": "聯電",
-      "entry": 170,
-      "d1Close": 178,
-      "d3Close": 164,
-      "d5Close": 164.5,
-      "d1Win": true,
-      "d3Win": false,
-      "d5Win": false,
-      "tp1Price": 175.1,
-      "tp2Price": 178.5,
-      "d5HighMax": 185.5,
-      "tp1Hit": true,
-      "tp2Hit": true
-    },
-    {
-      "date": "2026-06-23",
-      "pickDate": "2026-06-23",
-      "symbol": "3450",
-      "name": "聯鈞",
-      "entry": 612,
-      "d1Close": 581,
-      "d3Close": 530,
-      "d5Close": 532,
-      "d1Win": false,
-      "d3Win": false,
-      "d5Win": false,
-      "tp1Price": 630.36,
-      "tp2Price": 642.6,
-      "d5HighMax": 607,
-      "tp1Hit": false,
-      "tp2Hit": false
-    },
-    {
-      "date": "2026-06-23",
-      "pickDate": "2026-06-23",
-      "symbol": "3035",
-      "name": "智原",
-      "entry": 233,
-      "d1Close": 230.5,
-      "d3Close": 206.5,
-      "d5Close": 211,
-      "d1Win": false,
-      "d3Win": false,
-      "d5Win": false,
-      "tp1Price": 239.99,
-      "tp2Price": 244.65,
-      "d5HighMax": 245,
-      "tp1Hit": true,
-      "tp2Hit": true
-    },
     {
       "date": "2026-06-24",
       "pickDate": "2026-06-24",
@@ -6120,14 +6066,14 @@
       "name": "智易",
       "entry": 172.5,
       "d1Close": 189.5,
-      "d3Close": null,
+      "d3Close": 208,
       "d5Close": null,
       "d1Win": true,
-      "d3Win": null,
+      "d3Win": true,
       "d5Win": null,
       "tp1Price": 177.68,
       "tp2Price": 181.13,
-      "d5HighMax": 189.5,
+      "d5HighMax": 216,
       "tp1Hit": true,
       "tp2Hit": true
     },
@@ -6138,10 +6084,10 @@
       "name": "天鈺",
       "entry": 198,
       "d1Close": 196,
-      "d3Close": null,
+      "d3Close": 182.5,
       "d5Close": null,
       "d1Win": false,
-      "d3Win": null,
+      "d3Win": false,
       "d5Win": null,
       "tp1Price": 203.94,
       "tp2Price": 207.9,
@@ -6156,70 +6102,16 @@
       "name": "祥碩",
       "entry": 1290,
       "d1Close": 1375,
-      "d3Close": null,
+      "d3Close": 1345,
       "d5Close": null,
       "d1Win": true,
-      "d3Win": null,
+      "d3Win": true,
       "d5Win": null,
       "tp1Price": 1328.7,
       "tp2Price": 1354.5,
-      "d5HighMax": 1400,
+      "d5HighMax": 1415,
       "tp1Hit": true,
       "tp2Hit": true
-    },
-    {
-      "date": "2026-12-24",
-      "pickDate": "2026-12-22",
-      "symbol": "6183",
-      "name": "關貿",
-      "entry": 127,
-      "d1Close": null,
-      "d3Close": null,
-      "d5Close": null,
-      "d1Win": null,
-      "d3Win": null,
-      "d5Win": null,
-      "tp1Price": 130.81,
-      "tp2Price": 133.35,
-      "d5HighMax": null,
-      "tp1Hit": false,
-      "tp2Hit": false
-    },
-    {
-      "date": "2026-12-24",
-      "pickDate": "2026-12-22",
-      "symbol": "2548",
-      "name": "華固",
-      "entry": 110.5,
-      "d1Close": null,
-      "d3Close": null,
-      "d5Close": null,
-      "d1Win": null,
-      "d3Win": null,
-      "d5Win": null,
-      "tp1Price": 113.81,
-      "tp2Price": 116.03,
-      "d5HighMax": null,
-      "tp1Hit": false,
-      "tp2Hit": false
-    },
-    {
-      "date": "2026-12-24",
-      "pickDate": "2026-12-22",
-      "symbol": "1319",
-      "name": "東陽",
-      "entry": 77.6,
-      "d1Close": null,
-      "d3Close": null,
-      "d5Close": null,
-      "d1Win": null,
-      "d3Win": null,
-      "d5Win": null,
-      "tp1Price": 79.93,
-      "tp2Price": 81.48,
-      "d5HighMax": null,
-      "tp1Hit": false,
-      "tp2Hit": false
     }
   ]
 }
