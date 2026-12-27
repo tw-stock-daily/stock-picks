@@ -1,47 +1,41 @@
 {
   "version": "v3.9.2",
   "tradeStyle": "資金流強勢版v3.9.2",
-  "generatedAt": "2026-12-27T01:56:24+08:00",
-  "asOfLocal": "2026-12-27T01:56:24+08:00",
+  "generatedAt": "2026-12-27T14:13:34+08:00",
+  "asOfLocal": "2026-12-27T14:13:34+08:00",
   "date": "2026-12-27",
   "marketState": "weak",
   "hotThemes": [
     {
       "rank": 1,
       "theme": "AI伺服器",
-      "score": 33.45,
+      "score": 28.25,
       "news": [
         {
-          "title": "大人的聖誕交換禮物！互送台股砸一萬抱整年、「爛股王」請客 網笑：買這家算不算作弊 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOYkgyeUxjb2lXcE5SaUppMkZ1elZoTXExcDFjSk5rYXJseDBwQjNsc0hlNVo5eTBJN0E4VGJ6bGZtOVM0WnFnaXRBUnRYUUJ1NXBzd1lpM2dXVXVtN2xZZS1JMkEwZDlJczc4RXVxSm93VHBnNnJFRFphaWxYRG9oM2JwRDFodWc4QWF2cTdJNEM4UHc0SzVNTDAwaTN5MGhFY01JUTVmOXJxUmhIUHJnOF91OGpUNm8wSE5DZlNIa29FcUlXOVZSbmp5NXhFQzJReERkNVRFcEhCVm5PSENoNXZlR0xqeDZvWkJnWDQ2WUVZZjNMa0E5dk1HRU5tY1ZTcUlHMnR4eTE5Yk5pUkxWcXpzNkoxUS1ENF9pOTBURkJiSi1fRUF5eDZlMTd4bmNsMzNpcnpZZkNDU3Qtb1BkVlR0aUdWNnRJX2NnR044TExzSkVuVTJGMTlMWHY3VEQ0clR5Zk1sUDRFb196RzkzYmFSamI?oc=5",
-          "pubDate": "Sat, 26 Dec 2026 13:50:00 GMT",
-          "score": 1.6
-        },
-        {
-          "title": "AI伺服器淪提款機！外資出清「這2檔」6.5萬張 連賣鴻海2週帶走167億元 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZTFaZ2JxTHNuaDVFZE9kYW9COTVXNDhZZVdZMHRvNWRJZ252ZGpuN0lmWlZZd3hEaDRYUzdPZEJLS2lpUjk2Z3hSMU9MMm1udVBPSzhHOTdHekduRjNtV1Bjc1NuSGFuUWZ0bTRCWWU5SFhjWUtVN1lsLUd1Mzl3MlQxQmJTOGxPSXQ1X0FueFNvZXBya2JIYWlZOWlhTUJJTGw1V2lqUlR3TEpqVEV4MXpTdEhBV1F6aWxJRnBjVDdtVGUxbTBNSzBlZWsxdGNsQXlucjZXQWVNNnl1eDZyWHNRZkJ0eklaVHQ2aXc0T2Z2QVJvZUQxYkVQLXVXOHhyaEJYdTFiQU8yMTMtN3dpQVZxalV0eVR1NE9F?oc=5",
-          "pubDate": "Sat, 26 Dec 2026 11:50:00 GMT",
-          "score": 4.8
+          "title": "美出口管制趨嚴！2027年AI伺服器出貨年增下調至最低28％、後年剩8％ - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPWTZjQmtRSXVRQ2g0bXA4akNiYlZXaXlqUENkUXdDX0tnVGNvRDVEOVBxLVA0MGpacmRqLUtaUkswZk1QbE1QeEZUY2VtbkxJYmRUUmo4NktZMnFVWWVHVjdiOWExWE4teVNiTUJiSkZ6WThGN0lCZFo3c1ZkaGZOWlVOam8zcUhFSkNZempGTjVSQmpTUldrUXc3NnE0NU5pMkhtaGgzellEWlJYbU44bkZHa0wyRWtEMHFvN3FUS3VGR3AwZnp5QVk5aFlOaXQzQllQV1JiQktIcU9HUWcyWEx4RWdmWEJPcVFScFc5SUI1NjFSanZpLXg0WkdnMS00aEd0akp2Mmd4Rndoa0wyS3pKZjJoa2czc3ZuOFlpQzBEYnc0WE5ncDkxRDRmbElOd2xjUEFGRVNTRVcweENNX3FVSHo0czJEZWRMQ2RoelJuS0FER1k0Y21kS3oyRFdVUS1xY2dQbXpiSHBaV1BjRHpoWW03aThZTEhiUmdB?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 23:58:09 GMT",
+          "score": 3.2
         },
         {
           "title": "美中關稅凍結延長至2027 年 7 月！台股半導體、AI 伺服器與設備供應鏈影響一次看｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPNzdXU28yRzQzTHZzZXV2cGU0UkRQSGpTTXNodkxURXN0NWsxYmJEOWxITDhTRmhrQjdlZ05aeGhURFZYcUx5elRsTHBTTzFvOHdRWkx0RDFqMWZNdE9DN3dhUENxbXNpUUpxbFc5Y0RrQTEyQThsWE52SWRCV1B3bjZOMFBaUlRCS29ZekJaZmlqRW03QjBacW1IUk45bG5WSFI4Zk1LekJyOXdONEVXSFo1UXVVWTlIZ3dDVE9kRnREbzRsa1NlaTFWdU96UWp6cTJicEI4WHlDRDZXV1FhSWotV25aYy1XN2hhckVoUm0xQUIxajJYLWJNZ0xfVXdaTkdNR3lVT01rS1E3RWFDM0lwenFGdkdOQ0JBVkhSZ1FvNG9XUmpEczlrMXZFOTRhMmJGYi1VZjZFd3BNdzE1MGRaYWg2REJ6OVlQazZLZ3V4SXprS3lMUm9RYWV1YXlDeVo0bnM0LUE0MG9UXzJKWFFIOHN6aTBIT250cy1Oakk1S0FfUTAydXBYcVhlSUFlRHpqQVh4RFVwUjM5ZE9vWUZuclp6NEZBQzVTYk4wN2ZHUXNTbjlQYlhvYmRaUVJGdEpob0dFUzFMZGV6bV9LdzhNRzN4dHJCWWZyM0x6X21NLVdJMEhDNlFiRGcwWWltdkQ2Rkh1SVVFbjdDVTItX0pQUktFbmNCVS1Fb3k4eG82T3JpTTVrMFg2dC03cGhYWWlNdTR5X3c?oc=5",
-          "pubDate": "Thu, 24 Dec 2026 01:54:17 GMT",
-          "score": 1
+          "pubDate": "Thu, 24 Dec 2026 01:53:38 GMT",
+          "score": 0.8
+        },
+        {
+          "title": "【盤後焦點】AI伺服器資金轉強，「10檔概念股」強勢上攻！ - CMoney投資網誌",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xSkNwRF9qLW90ZGo5dzJaMHBXM1dqNlFUelpuRFIwU0hQNExyci1GdEQzRkhnUnZ2ZDJqRHo4ZXcwM2VlY1N2dHJURW5LbEw4SS02enRxenNYc2plUEJaX2ktZk9xZ3YyV3hZRENZV1ZlRnV3a1pxM1dNNUdOUQ?oc=5",
+          "pubDate": "Fri, 25 Dec 2026 07:12:40 GMT",
+          "score": 2.3
         }
       ]
     },
     {
       "rank": 2,
       "theme": "半導體",
-      "score": 20.2,
+      "score": 26.3,
       "news": [
-        {
-          "title": "台股走勢越看越毛？ 網比對2008年崩盤前K線：3個地方太像了 - Yahoo股市",
-          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOUV9zamhidTlqSXhBMlMtX05qbWdrTjF2VnJqdXBXMk5KRTZ4aGdFbWFRMGpZaU9YVk5GV3I4QzR6MmpDVkdMWEY4cjNfXzVIUWc1VldjTnItSFRBUExwTHFzdHlzbmhnQTI5T0ZZRTBlbjVNU3lzQkRpLXozaDExS002V0syUTNkbDJKd3J0ZFNPUkY0WWFlc3RIOW5ndWthLXRRdEFJQjlkdnVOZVRQNndHRENnSXNxQnBzTE5xcndEWVB6TjNKNlJoTUJRQlB5QTB3RkRIVHFGWXFnYUd5c2Jhc2thRmVMd2xsSHU2WkFLQmcxWUQxcGdzYl9vQVR4TnJZeDg3d3Y0MkF3R1BaM0hvYXpHZ3hjWGsycmhYRzFTQ19ONVpfVktRTDN3SU1lM3FsQUFwbWlHSXhNT3F1S1cyaEZBemlsLXkyNE9JVks5dUhhRERidzhueXEtaHlmZm9Pejd1ZUlZY0ZxSXc?oc=5",
-          "pubDate": "Thu, 24 Dec 2026 09:34:00 GMT",
-          "score": 1
-        },
         {
           "title": "台股今開盤慘了？財經達人驚揭「週末3大鬼故事」 - Yahoo股市",
           "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQVmU3dnBjcmlKcWNmU0pWdk9hOXBObXAxSEJ0MHB2WDVXSzVMRFlzdmU4bndxVmVIU2h0ckltSWJCNXY1UWU1Z0dBTnM2ZkQ3djg5cTl5dUt5TnFMN2JZdkJZeGRMbHRJb2JIeWdMYjVYU1VtbEczT09sM2JiWExKQUVWcGlJTlM3Mk92eE5IaC04S19aZDFqMUJWMjl2U3QxNksxY2Z6ZjZiaGl3YlV2Z3A5STdWNW91Q0U5UERpWmtlSmt2aUpFTVo3UW1WY3lDMHBfN3k2UTNKT0szYUhQNW5sV0RlODBxYmFMTEJmRV84dUtoeUE0YkZMWUpvZ0czZFpOUk5JdkgtQ19WNWxTYmptdktWaE1oQTZGVFVHOXB4M3dkbUhmd05GVmxCamgzTGVEaDZOemsxSTFOTDdhbm5QYw?oc=5",
@@ -49,17 +43,23 @@
           "score": 0.55
         },
         {
+          "title": "川普一席話挽救半導體？ 輝達領軍半導體股反彈 - Yahoo股市",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNLTlxTF9wOThWdDVKRVJ5UUdVRk9IVl9yTXBnRGxFU1JTeksteHZISUNSNjFCaGFrZlB3ZnJLMURzSmVwQ1lRV0xmaF9mTnZuN3dkOGM4U1RBSUEyNG8zVGhsNjNxNHMxRFRvRzNwTno1MFVuTXU4N0p3SDFKQlhyamdTZUY1UXdfSW9KbjdsazcySHFLODh6Sk5vZV9IQUc2clJuQThDdmFkemtVLW8yaWN6bEdkQzZWbTVYV3R5RmdKVHh3NlhBVTRsMHVNMk5tWktXTE00UjRsa05XaUZfWWVlVVplNU9rV1Q2ZVhPQ3M0QmxRSklGOEdxalVXWC1RYndpbGI5ZV9sUVVnMlpYV1dLbXZRemttdW9UUjJ4MnhuTnRVRmQ0azdMX0t0UkFHTU1qSVNIUTZFVDVZS0ZFaHZ3?oc=5",
+          "pubDate": "Sat, 26 Dec 2026 08:40:59 GMT",
+          "score": 1.35
+        },
+        {
           "title": "美中關稅凍結延長至2027 年 7 月！台股半導體、AI 伺服器與設備供應鏈影響一次看｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPNzdXU28yRzQzTHZzZXV2cGU0UkRQSGpTTXNodkxURXN0NWsxYmJEOWxITDhTRmhrQjdlZ05aeGhURFZYcUx5elRsTHBTTzFvOHdRWkx0RDFqMWZNdE9DN3dhUENxbXNpUUpxbFc5Y0RrQTEyQThsWE52SWRCV1B3bjZOMFBaUlRCS29ZekJaZmlqRW03QjBacW1IUk45bG5WSFI4Zk1LekJyOXdONEVXSFo1UXVVWTlIZ3dDVE9kRnREbzRsa1NlaTFWdU96UWp6cTJicEI4WHlDRDZXV1FhSWotV25aYy1XN2hhckVoUm0xQUIxajJYLWJNZ0xfVXdaTkdNR3lVT01rS1E3RWFDM0lwenFGdkdOQ0JBVkhSZ1FvNG9XUmpEczlrMXZFOTRhMmJGYi1VZjZFd3BNdzE1MGRaYWg2REJ6OVlQazZLZ3V4SXprS3lMUm9RYWV1YXlDeVo0bnM0LUE0MG9UXzJKWFFIOHN6aTBIT250cy1Oakk1S0FfUTAydXBYcVhlSUFlRHpqQVh4RFVwUjM5ZE9vWUZuclp6NEZBQzVTYk4wN2ZHUXNTbjlQYlhvYmRaUVJGdEpob0dFUzFMZGV6bV9LdzhNRzN4dHJCWWZyM0x6X21NLVdJMEhDNlFiRGcwWWltdkQ2Rkh1SVVFbjdDVTItX0pQUktFbmNCVS1Fb3k4eG82T3JpTTVrMFg2dC03cGhYWWlNdTR5X3c?oc=5",
-          "pubDate": "Thu, 24 Dec 2026 01:54:17 GMT",
-          "score": 1
+          "pubDate": "Thu, 24 Dec 2026 01:53:38 GMT",
+          "score": 0.8
         }
       ]
     },
     {
       "rank": 3,
       "theme": "CPO/光通訊",
-      "score": 19.5,
+      "score": 20,
       "news": [
         {
           "title": "明年光通訊營收占比上看逾3成！「光電半導體廠」加速搶攻NPO、CPO商機法人看好全年營運挑戰新高 - Yahoo股市",
@@ -84,13 +84,13 @@
     {
       "rank": 4,
       "theme": "機器人/自動化",
-      "score": 7.2,
+      "score": 7.05,
       "news": [
         {
           "title": "今日漲停股｜AI散熱與機器人強勢反彈，奇鋐、所羅門、浩鼎強攻漲停，台股量縮勁揚768點 1224｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxObkh3SkJJWUtCRHktQjlkVWpYS1hLdXNtLXFYYWpCcFJnc2FnUEgyNEFqUVh4SVNkejdLMWpYWWIwWnFwbVk5ZXJ6SHRUS2NORWoxNEpMeHRIUzZzYlhwdlZjTVB3dXppYkg2d1JtU0ZfMHdfaGZGTm5hVHZzOVVfZTRrV0F5WnVySGkxTnQwS0Y2ODZkazNtYjJFM2pPSUh1c1N5VHdEWHJBdGZrWmk5VVVqNFdZYzdRUmM5TTYydV9KdmVXRTFxRWNqTGZTRGpiMTdfOGtBWmVENWNHUFMyVFRMSk9qSXVfOXpudGZ5LXRLd25jbGJud0JCSW1zdE1KUjhlU0hGWmdyMjR6dUQ3dm4wVlhDRGhrVFMxRUttUzdaQXlzaFVDaHE0eHVCMkRQRVhwNDUteHJUN2NzeUl2YVFoUW1na0xKQnNGNzV5aGdpNXg1SzdOOG1aOFdtNjdUX0VSX25TZzRKMFpoendrWjJYalBNQWxHeUdOd09kTUhVY0JXVWlkalBkUWVyUmdHTjhHd0paM3hYLVdNOFJmWEN2dlZGd1NXUjFuQ2FITi10QmpQd0JqcFVfcVFCcklGZFlhcGhtSUduWG9ZdWUxdng4OVdhd0NPem5PeUk4TDhxMzQwVEQzTl8xSEUzaDJTdE5IZF9rTFVQclZvQU1KRmRQVEZKV1c5X0o0Um55bEZ4T25TNVJVSl9QbDBLLTZjZHc?oc=5",
           "pubDate": "Thu, 24 Dec 2026 22:25:08 GMT",
-          "score": 1.15
+          "score": 1
         },
         {
           "title": "達明AI機器人進駐廣達德國廠！搶攻歐洲車用電子 導入ECU檢測產線 - Yahoo股市",
