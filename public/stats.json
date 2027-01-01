@@ -1,10 +1,10 @@
 {
   "version": "stats-v2-with-tp2",
-  "generatedAt": "2027-01-01T07:24:45.483Z",
-  "range": "2026-02-05 ~ 2027-01-01",
-  "totalHistoryFiles": 315,
-  "validPickDays": 241,
-  "totalSamples": 334,
+  "generatedAt": "2027-01-01T20:42:36.370Z",
+  "range": "2026-02-05 ~ 2027-01-02",
+  "totalHistoryFiles": 316,
+  "validPickDays": 242,
+  "totalSamples": 337,
   "d1": {
     "samples": 328,
     "wins": 155,
@@ -36,14 +36,14 @@
   },
   "dailyHit": {
     "tp1": {
-      "days": 241,
+      "days": 242,
       "hitDays": 108,
-      "hitRate": 0.44813278008298757
+      "hitRate": 0.4462809917355372
     },
     "tp2": {
-      "days": 241,
+      "days": 242,
       "hitDays": 98,
-      "hitRate": 0.4066390041493776
+      "hitRate": 0.4049586776859504
     }
   },
   "details": [
@@ -6055,6 +6055,60 @@
       "d5Win": null,
       "tp1Price": 32.08,
       "tp2Price": 32.71,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2027-01-02",
+      "pickDate": "2026-12-31",
+      "symbol": "2379",
+      "name": "瑞昱",
+      "entry": 959,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 987.77,
+      "tp2Price": 1006.95,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2027-01-02",
+      "pickDate": "2026-12-31",
+      "symbol": "2634",
+      "name": "漢翔",
+      "entry": 60.9,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 62.73,
+      "tp2Price": 63.95,
+      "d5HighMax": null,
+      "tp1Hit": false,
+      "tp2Hit": false
+    },
+    {
+      "date": "2027-01-02",
+      "pickDate": "2026-12-31",
+      "symbol": "2451",
+      "name": "創見",
+      "entry": 309,
+      "d1Close": null,
+      "d3Close": null,
+      "d5Close": null,
+      "d1Win": null,
+      "d3Win": null,
+      "d5Win": null,
+      "tp1Price": 318.27,
+      "tp2Price": 324.45,
       "d5HighMax": null,
       "tp1Hit": false,
       "tp2Hit": false
